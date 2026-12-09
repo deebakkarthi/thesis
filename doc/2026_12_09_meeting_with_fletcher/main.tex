@@ -1,0 +1,125 @@
+\documentclass{beamer}
+\usetheme{Madrid}
+\usecolortheme{beaver}
+
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{xcolor}
+
+\graphicspath{ {./} }
+
+\title{LLMs for SVA generation}
+\author{Deebakkarthi Chinnasame Rani}
+\institute[U.Va.]{University of Virginia}
+
+\begin{document}
+\maketitle
+
+\begin{frame}{Failures of the Oracle model}
+\begin{figure}
+\centering
+\includegraphics[width=0.9\textwidth]{oracle}
+\end{figure}
+\end{frame}
+
+\begin{frame}{Why?}
+\begin{figure}
+\centering
+\includegraphics[width=0.45\textwidth, height=0.45\textwidth]{python_count}
+\includegraphics[width=0.45\textwidth, height=0.45\textwidth]{verilog_count}
+\end{figure}
+\end{frame}
+
+\begin{frame}{HLE style Verilog Knowledge Benchmark}
+\begin{example}
+\textit{
+Synthesis tools process a Verilog \texttt{task} that contains an
+\texttt{@(posedge clk)} event control statement. What is the synthesis outcome?
+}
+\begin{enumerate}
+\item The synthesis tool infers a flip-flop clocked by the embedded clock event inside the task
+\item The synthesis tool ignores all timing constructs in the task; simulation and synthesis may differ if functionality depends on those constructs
+\item The synthesis tool issues a fatal error and aborts compilation
+\item The synthesis tool treats the \texttt{@(posedge clk)} as a
+sensitivity-list trigger and infers the correct sequential logic
+\item The task is treated as a \texttt{function} and all timing constructs
+are silently removed
+\end{enumerate}
+\end{example}
+\end{frame}
+
+\begin{frame}{Power of Autonomy}
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{|c|c|c|c|}
+\hline
+Model               & Sequential       & Agentic            & Batch \\
+\hline
+\texttt{opus-5.5}   & 216/221 (97.7)   & 218/221  (98.6\%)  & {\color{red}156/221 (70.6\%)}\\
+\texttt{sonnet-5.5} & 211/221 (95.5)   & 215/221  (97.3\%)  & {\color{red}128/221 (57.9\%)}\\
+\texttt{haiku-5.5}  & 196/221 (88.7)   & 205/221  (92.8\%)  & {\color{red}98/221  (44.3\%)}\\
+\hline
+\end{tabular}%
+}
+\begin{itemize}
+\item Despite the questions (~160k vs. 1M) comfortable fitting inside the context
+window, even \texttt{opus} failed to output atleast the correct number of answers
+\item The agents made 3-5 \texttt{Read} calls
+\item They also used \texttt{head -c} to peek at the file before answering
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Automated Prompt Optimization}
+\begin{figure}
+\centering
+\includegraphics[width=\textwidth]{flow}
+\end{figure}
+\end{frame}
+
+\begin{frame}{Key techniques identified}
+\begin{itemize}
+\item Double Checking\\
+\textit{
+\texttt{Before finalizing, walk through each assertion and try to construct an
+input sequence that violates it}}
+\item Planning\\
+\textit{
+\texttt{Make a list of these items first and then write assertions}}
+\item Explicit reasoning and source for such reasoning\\
+\textit{
+\texttt{Above every assertion write a short comment that names its source}$\ldots$\texttt{
+As you work, explain your reasoning in plain text}}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Results on \texttt{xgate}}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{|c|c|c|c|}
+\hline
+Metric & AssertLLM2 \texttt{sonnet-4.5} & AssertLLM2 \texttt{opus-5.5} & Ours \texttt{opus-5.5}\\
+\hline
+Proven & ?/?($\approx$ 79\%)  & 125/126 (99.2\%) & 427/428 (99.7\%)\\
+Formal Coverage & $\approx 10\%$ & 12.75\% & 93.57\% \\
+Stimuli Coverage & - & 21.19\% & 95.74\% \\
+COI Coverage & $\approx 59\%$ & 64.86\% & 97.74\% \\
+Proof-core Coverage & $\approx 10\%$ & 12.75\% & 93.57\% \\
+\hline
+\end{tabular}%
+}
+\end{frame}
+
+\begin{frame}{Drawbacks}
+\begin{itemize}
+\item Token hungry
+\item Seems very simple and rudimentary
+\item The some parts of the prompt looks like an enumeration of errors which
+is not likely to be scale
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Future Plan?}
+\centering
+\includegraphics[width=\textwidth]{auditor}
+\end{frame}
+
+\end{document}
