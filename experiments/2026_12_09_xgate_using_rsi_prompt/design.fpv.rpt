@@ -1,0 +1,1308 @@
+
+==============================================================
+    Jasper Verification Results
+==============================================================
+    2026.03 FCS 64 bits for Linux64 4.18.0-372.26.1.el8_6.x86_64
+    Host Name: node2-s.ece.Virginia.EDU
+    User Name: brg8ve
+    Printed on: Wednesday, Dec 9, 2026 12:42:20 PM EST
+    Working Directory: /net/marysrock.ece.Virginia.EDU/maryisan/users/brg8ve/.local/src/thesis/experiments/2026_12_09_xgate_using_rsi_prompt
+
+
+==============================================================
+SUMMARY
+==============================================================
+    Total Tasks           : 1
+    Total Properties      : 1264
+          assumptions     : 0                   
+           - approved     : 0                   
+           - temporary    : 0                   
+          assertions      : 428                 
+           - proven       : 427                 ( 99.8% )
+           - marked_proven: 0                   ( 0.0% )
+           - cex          : 0                   ( 0.0% )
+           - ar_cex       : 0                   ( 0.0% )
+           - undetermined : 1                   ( 0.2% )
+           - unprocessed  : 0                   ( 0.0% )
+           - error        : 0                   ( 0.0% )
+          covers          : 836                 
+           - unreachable  : 0                   ( 0.0% )
+           - covered      : 0                   ( 0.0% )
+           - ar_covered   : 0                   ( 0.0% )
+           - undetermined : 0                   ( 0.0% )
+           - unprocessed  : 836                 ( 100.0% )
+           - error        : 0                   ( 0.0% )
+
+==============================================================
+RESULTS
+==============================================================
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+       Name                                                                                       |    Result    |  Engine  |  Bound  |  Time    
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+---[ <embedded> ]----------------------------------------------------------------------------------------------------------------------------------
+[1]   xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_rst                                      proven          ADcustom14  Infinite  0.000 s   
+[2]   xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_rst:witness1                             unprocessed     ?          1 -     0.000 s      
+[3]   xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_rst:precondition1                        unprocessed     ?          1 -     0.000 s      
+[4]   xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_legal                                    proven          ADcustom14  Infinite  0.000 s   
+[5]   xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_legal:witness1                           unprocessed     ?          1 -     0.000 s      
+[6]   xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_host_lock                                proven          ADcustom14  Infinite  0.000 s   
+[7]   xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_host_lock:witness1                       unprocessed     ?          1 -     0.000 s      
+[8]   xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_host_lock:precondition1                  unprocessed     ?          1 -     0.000 s      
+[9]   xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_lock                                proven          ADcustom14  Infinite  0.000 s   
+[10]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_lock:witness1                       unprocessed     ?          1 -     0.000 s      
+[11]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_lock:precondition1                  unprocessed     ?          1 -     0.000 s      
+[12]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_free_stay                                proven          ADcustom14  Infinite  0.000 s   
+[13]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_free_stay:witness1                       unprocessed     ?          1 -     0.000 s      
+[14]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_free_stay:precondition1                  unprocessed     ?          1 -     0.000 s      
+[15]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_host_keep                                proven          ADcustom14  Infinite  0.000 s   
+[16]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_host_keep:witness1                       unprocessed     ?          1 -     0.000 s      
+[17]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_host_keep:precondition1                  unprocessed     ?          1 -     0.000 s      
+[18]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_host_release                             proven          ADcustom14  Infinite  0.000 s   
+[19]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_host_release:witness1                    unprocessed     ?          1 -     0.000 s      
+[20]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_host_release:precondition1               unprocessed     ?          1 -     0.000 s      
+[21]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_keep                                proven          ADcustom14  Infinite  0.000 s   
+[22]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_keep:witness1                       unprocessed     ?          1 -     0.000 s      
+[23]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_keep:precondition1                  unprocessed     ?          1 -     0.000 s      
+[24]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_release                             proven          ADcustom14  Infinite  0.000 s   
+[25]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_release:witness1                    unprocessed     ?          1 -     0.000 s      
+[26]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_release:precondition1               unprocessed     ?          1 -     0.000 s      
+[27]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_no_steal                                 proven          ADcustom14  Infinite  0.000 s   
+[28]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_no_steal:witness1                        unprocessed     ?          1 -     0.000 s      
+[29]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_no_steal:precondition1                   unprocessed     ?          1 -     0.000 s      
+[30]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_status_sel                          proven          PRE    Infinite    0.000 s      
+[31]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_status_sel:witness1                 unprocessed     ?          1 -     0.000 s      
+[32]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_status_sel:precondition1            unprocessed     ?          1 -     0.000 s      
+[33]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_status_own                          proven          ADcustom14  Infinite  0.000 s   
+[34]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_status_own:witness1                 unprocessed     ?          1 -     0.000 s      
+[35]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_status_own:precondition1            unprocessed     ?          1 -     0.000 s      
+[36]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_status_get                          proven          ADcustom14  Infinite  0.000 s   
+[37]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_status_get:witness1                 unprocessed     ?          1 -     0.000 s      
+[38]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_status_get:precondition1            unprocessed     ?          1 -     0.000 s      
+[39]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_status_host                         proven          ADcustom14  Infinite  0.000 s   
+[40]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_status_host:witness1                unprocessed     ?          1 -     0.000 s      
+[41]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_status_host:precondition1           unprocessed     ?          1 -     0.000 s      
+[42]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_status_lost                         proven          ADcustom14  Infinite  0.000 s   
+[43]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_status_lost:witness1                unprocessed     ?          1 -     0.000 s      
+[44]  xgate_top.risc.semaphore_[0].sbit.u_semaphore_bit_sva.a_risc_status_lost:precondition1           unprocessed     ?          1 -     0.000 s      
+[45]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_rst                                      proven          ADcustom14  Infinite  0.000 s   
+[46]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_rst:witness1                             unprocessed     ?          1 -     0.000 s      
+[47]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_rst:precondition1                        unprocessed     ?          1 -     0.000 s      
+[48]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_legal                                    proven          ADcustom14  Infinite  0.000 s   
+[49]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_legal:witness1                           unprocessed     ?          1 -     0.000 s      
+[50]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_host_lock                                proven          ADcustom14  Infinite  0.000 s   
+[51]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_host_lock:witness1                       unprocessed     ?          1 -     0.000 s      
+[52]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_host_lock:precondition1                  unprocessed     ?          1 -     0.000 s      
+[53]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_lock                                proven          ADcustom14  Infinite  0.000 s   
+[54]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_lock:witness1                       unprocessed     ?          1 -     0.000 s      
+[55]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_lock:precondition1                  unprocessed     ?          1 -     0.000 s      
+[56]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_free_stay                                proven          ADcustom14  Infinite  0.000 s   
+[57]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_free_stay:witness1                       unprocessed     ?          1 -     0.000 s      
+[58]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_free_stay:precondition1                  unprocessed     ?          1 -     0.000 s      
+[59]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_host_keep                                proven          ADcustom14  Infinite  0.000 s   
+[60]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_host_keep:witness1                       unprocessed     ?          1 -     0.000 s      
+[61]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_host_keep:precondition1                  unprocessed     ?          1 -     0.000 s      
+[62]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_host_release                             proven          ADcustom14  Infinite  0.000 s   
+[63]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_host_release:witness1                    unprocessed     ?          1 -     0.000 s      
+[64]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_host_release:precondition1               unprocessed     ?          1 -     0.000 s      
+[65]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_keep                                proven          ADcustom14  Infinite  0.000 s   
+[66]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_keep:witness1                       unprocessed     ?          1 -     0.000 s      
+[67]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_keep:precondition1                  unprocessed     ?          1 -     0.000 s      
+[68]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_release                             proven          ADcustom14  Infinite  0.000 s   
+[69]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_release:witness1                    unprocessed     ?          1 -     0.000 s      
+[70]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_release:precondition1               unprocessed     ?          1 -     0.000 s      
+[71]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_no_steal                                 proven          ADcustom14  Infinite  0.000 s   
+[72]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_no_steal:witness1                        unprocessed     ?          1 -     0.000 s      
+[73]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_no_steal:precondition1                   unprocessed     ?          1 -     0.000 s      
+[74]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_status_sel                          proven          PRE    Infinite    0.000 s      
+[75]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_status_sel:witness1                 unprocessed     ?          1 -     0.000 s      
+[76]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_status_sel:precondition1            unprocessed     ?          1 -     0.000 s      
+[77]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_status_own                          proven          ADcustom14  Infinite  0.000 s   
+[78]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_status_own:witness1                 unprocessed     ?          1 -     0.000 s      
+[79]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_status_own:precondition1            unprocessed     ?          1 -     0.000 s      
+[80]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_status_get                          proven          ADcustom14  Infinite  0.000 s   
+[81]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_status_get:witness1                 unprocessed     ?          1 -     0.000 s      
+[82]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_status_get:precondition1            unprocessed     ?          1 -     0.000 s      
+[83]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_status_host                         proven          ADcustom14  Infinite  0.000 s   
+[84]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_status_host:witness1                unprocessed     ?          1 -     0.000 s      
+[85]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_status_host:precondition1           unprocessed     ?          1 -     0.000 s      
+[86]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_status_lost                         proven          ADcustom14  Infinite  0.000 s   
+[87]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_status_lost:witness1                unprocessed     ?          1 -     0.000 s      
+[88]  xgate_top.risc.semaphore_[1].sbit.u_semaphore_bit_sva.a_risc_status_lost:precondition1           unprocessed     ?          1 -     0.000 s      
+[89]  xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_rst                                      proven          ADcustom14  Infinite  0.000 s   
+[90]  xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_rst:witness1                             unprocessed     ?          1 -     0.000 s      
+[91]  xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_rst:precondition1                        unprocessed     ?          1 -     0.000 s      
+[92]  xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_legal                                    proven          ADcustom14  Infinite  0.000 s   
+[93]  xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_legal:witness1                           unprocessed     ?          1 -     0.000 s      
+[94]  xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_host_lock                                proven          ADcustom14  Infinite  0.000 s   
+[95]  xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_host_lock:witness1                       unprocessed     ?          1 -     0.000 s      
+[96]  xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_host_lock:precondition1                  unprocessed     ?          1 -     0.000 s      
+[97]  xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_lock                                proven          ADcustom14  Infinite  0.000 s   
+[98]  xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_lock:witness1                       unprocessed     ?          1 -     0.000 s      
+[99]  xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_lock:precondition1                  unprocessed     ?          1 -     0.000 s      
+[100] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_free_stay                                proven          ADcustom14  Infinite  0.000 s   
+[101] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_free_stay:witness1                       unprocessed     ?          1 -     0.000 s      
+[102] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_free_stay:precondition1                  unprocessed     ?          1 -     0.000 s      
+[103] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_host_keep                                proven          ADcustom14  Infinite  0.000 s   
+[104] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_host_keep:witness1                       unprocessed     ?          1 -     0.000 s      
+[105] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_host_keep:precondition1                  unprocessed     ?          1 -     0.000 s      
+[106] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_host_release                             proven          ADcustom14  Infinite  0.000 s   
+[107] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_host_release:witness1                    unprocessed     ?          1 -     0.000 s      
+[108] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_host_release:precondition1               unprocessed     ?          1 -     0.000 s      
+[109] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_keep                                proven          ADcustom14  Infinite  0.000 s   
+[110] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_keep:witness1                       unprocessed     ?          1 -     0.000 s      
+[111] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_keep:precondition1                  unprocessed     ?          1 -     0.000 s      
+[112] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_release                             proven          ADcustom14  Infinite  0.000 s   
+[113] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_release:witness1                    unprocessed     ?          1 -     0.000 s      
+[114] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_release:precondition1               unprocessed     ?          1 -     0.000 s      
+[115] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_no_steal                                 proven          ADcustom14  Infinite  0.000 s   
+[116] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_no_steal:witness1                        unprocessed     ?          1 -     0.000 s      
+[117] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_no_steal:precondition1                   unprocessed     ?          1 -     0.000 s      
+[118] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_status_sel                          proven          PRE    Infinite    0.000 s      
+[119] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_status_sel:witness1                 unprocessed     ?          1 -     0.000 s      
+[120] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_status_sel:precondition1            unprocessed     ?          1 -     0.000 s      
+[121] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_status_own                          proven          ADcustom14  Infinite  0.000 s   
+[122] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_status_own:witness1                 unprocessed     ?          1 -     0.000 s      
+[123] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_status_own:precondition1            unprocessed     ?          1 -     0.000 s      
+[124] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_status_get                          proven          ADcustom14  Infinite  0.000 s   
+[125] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_status_get:witness1                 unprocessed     ?          1 -     0.000 s      
+[126] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_status_get:precondition1            unprocessed     ?          1 -     0.000 s      
+[127] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_status_host                         proven          ADcustom14  Infinite  0.000 s   
+[128] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_status_host:witness1                unprocessed     ?          1 -     0.000 s      
+[129] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_status_host:precondition1           unprocessed     ?          1 -     0.000 s      
+[130] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_status_lost                         proven          ADcustom14  Infinite  0.000 s   
+[131] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_status_lost:witness1                unprocessed     ?          1 -     0.000 s      
+[132] xgate_top.risc.semaphore_[2].sbit.u_semaphore_bit_sva.a_risc_status_lost:precondition1           unprocessed     ?          1 -     0.000 s      
+[133] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_rst                                      proven          ADcustom14  Infinite  0.000 s   
+[134] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_rst:witness1                             unprocessed     ?          1 -     0.000 s      
+[135] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_rst:precondition1                        unprocessed     ?          1 -     0.000 s      
+[136] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_legal                                    proven          ADcustom14  Infinite  0.000 s   
+[137] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_legal:witness1                           unprocessed     ?          1 -     0.000 s      
+[138] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_host_lock                                proven          ADcustom14  Infinite  0.000 s   
+[139] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_host_lock:witness1                       unprocessed     ?          1 -     0.000 s      
+[140] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_host_lock:precondition1                  unprocessed     ?          1 -     0.000 s      
+[141] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_lock                                proven          ADcustom14  Infinite  0.000 s   
+[142] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_lock:witness1                       unprocessed     ?          1 -     0.000 s      
+[143] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_lock:precondition1                  unprocessed     ?          1 -     0.000 s      
+[144] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_free_stay                                proven          ADcustom14  Infinite  0.000 s   
+[145] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_free_stay:witness1                       unprocessed     ?          1 -     0.000 s      
+[146] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_free_stay:precondition1                  unprocessed     ?          1 -     0.000 s      
+[147] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_host_keep                                proven          ADcustom14  Infinite  0.000 s   
+[148] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_host_keep:witness1                       unprocessed     ?          1 -     0.000 s      
+[149] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_host_keep:precondition1                  unprocessed     ?          1 -     0.000 s      
+[150] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_host_release                             proven          ADcustom14  Infinite  0.000 s   
+[151] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_host_release:witness1                    unprocessed     ?          1 -     0.000 s      
+[152] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_host_release:precondition1               unprocessed     ?          1 -     0.000 s      
+[153] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_keep                                proven          ADcustom14  Infinite  0.000 s   
+[154] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_keep:witness1                       unprocessed     ?          1 -     0.000 s      
+[155] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_keep:precondition1                  unprocessed     ?          1 -     0.000 s      
+[156] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_release                             proven          ADcustom14  Infinite  0.000 s   
+[157] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_release:witness1                    unprocessed     ?          1 -     0.000 s      
+[158] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_release:precondition1               unprocessed     ?          1 -     0.000 s      
+[159] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_no_steal                                 proven          ADcustom14  Infinite  0.000 s   
+[160] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_no_steal:witness1                        unprocessed     ?          1 -     0.000 s      
+[161] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_no_steal:precondition1                   unprocessed     ?          1 -     0.000 s      
+[162] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_status_sel                          proven          PRE    Infinite    0.000 s      
+[163] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_status_sel:witness1                 unprocessed     ?          1 -     0.000 s      
+[164] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_status_sel:precondition1            unprocessed     ?          1 -     0.000 s      
+[165] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_status_own                          proven          ADcustom14  Infinite  0.000 s   
+[166] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_status_own:witness1                 unprocessed     ?          1 -     0.000 s      
+[167] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_status_own:precondition1            unprocessed     ?          1 -     0.000 s      
+[168] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_status_get                          proven          ADcustom14  Infinite  0.000 s   
+[169] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_status_get:witness1                 unprocessed     ?          1 -     0.000 s      
+[170] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_status_get:precondition1            unprocessed     ?          1 -     0.000 s      
+[171] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_status_host                         proven          ADcustom14  Infinite  0.000 s   
+[172] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_status_host:witness1                unprocessed     ?          1 -     0.000 s      
+[173] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_status_host:precondition1           unprocessed     ?          1 -     0.000 s      
+[174] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_status_lost                         proven          ADcustom14  Infinite  0.000 s   
+[175] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_status_lost:witness1                unprocessed     ?          1 -     0.000 s      
+[176] xgate_top.risc.semaphore_[3].sbit.u_semaphore_bit_sva.a_risc_status_lost:precondition1           unprocessed     ?          1 -     0.000 s      
+[177] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_rst                                      proven          ADcustom14  Infinite  0.000 s   
+[178] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_rst:witness1                             unprocessed     ?          1 -     0.000 s      
+[179] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_rst:precondition1                        unprocessed     ?          1 -     0.000 s      
+[180] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_legal                                    proven          ADcustom14  Infinite  0.000 s   
+[181] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_legal:witness1                           unprocessed     ?          1 -     0.000 s      
+[182] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_host_lock                                proven          ADcustom14  Infinite  0.000 s   
+[183] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_host_lock:witness1                       unprocessed     ?          1 -     0.000 s      
+[184] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_host_lock:precondition1                  unprocessed     ?          1 -     0.000 s      
+[185] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_lock                                proven          ADcustom14  Infinite  0.000 s   
+[186] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_lock:witness1                       unprocessed     ?          1 -     0.000 s      
+[187] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_lock:precondition1                  unprocessed     ?          1 -     0.000 s      
+[188] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_free_stay                                proven          ADcustom14  Infinite  0.000 s   
+[189] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_free_stay:witness1                       unprocessed     ?          1 -     0.000 s      
+[190] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_free_stay:precondition1                  unprocessed     ?          1 -     0.000 s      
+[191] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_host_keep                                proven          ADcustom14  Infinite  0.000 s   
+[192] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_host_keep:witness1                       unprocessed     ?          1 -     0.000 s      
+[193] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_host_keep:precondition1                  unprocessed     ?          1 -     0.000 s      
+[194] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_host_release                             proven          ADcustom14  Infinite  0.000 s   
+[195] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_host_release:witness1                    unprocessed     ?          1 -     0.000 s      
+[196] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_host_release:precondition1               unprocessed     ?          1 -     0.000 s      
+[197] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_keep                                proven          ADcustom14  Infinite  0.000 s   
+[198] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_keep:witness1                       unprocessed     ?          1 -     0.000 s      
+[199] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_keep:precondition1                  unprocessed     ?          1 -     0.000 s      
+[200] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_release                             proven          ADcustom14  Infinite  0.000 s   
+[201] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_release:witness1                    unprocessed     ?          1 -     0.000 s      
+[202] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_release:precondition1               unprocessed     ?          1 -     0.000 s      
+[203] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_no_steal                                 proven          ADcustom14  Infinite  0.000 s   
+[204] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_no_steal:witness1                        unprocessed     ?          1 -     0.000 s      
+[205] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_no_steal:precondition1                   unprocessed     ?          1 -     0.000 s      
+[206] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_status_sel                          proven          PRE    Infinite    0.000 s      
+[207] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_status_sel:witness1                 unprocessed     ?          1 -     0.000 s      
+[208] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_status_sel:precondition1            unprocessed     ?          1 -     0.000 s      
+[209] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_status_own                          proven          ADcustom14  Infinite  0.000 s   
+[210] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_status_own:witness1                 unprocessed     ?          1 -     0.000 s      
+[211] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_status_own:precondition1            unprocessed     ?          1 -     0.000 s      
+[212] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_status_get                          proven          ADcustom14  Infinite  0.000 s   
+[213] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_status_get:witness1                 unprocessed     ?          1 -     0.000 s      
+[214] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_status_get:precondition1            unprocessed     ?          1 -     0.000 s      
+[215] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_status_host                         proven          ADcustom14  Infinite  0.000 s   
+[216] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_status_host:witness1                unprocessed     ?          1 -     0.000 s      
+[217] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_status_host:precondition1           unprocessed     ?          1 -     0.000 s      
+[218] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_status_lost                         proven          ADcustom14  Infinite  0.000 s   
+[219] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_status_lost:witness1                unprocessed     ?          1 -     0.000 s      
+[220] xgate_top.risc.semaphore_[4].sbit.u_semaphore_bit_sva.a_risc_status_lost:precondition1           unprocessed     ?          1 -     0.000 s      
+[221] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_rst                                      proven          ADcustom14  Infinite  0.000 s   
+[222] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_rst:witness1                             unprocessed     ?          1 -     0.000 s      
+[223] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_rst:precondition1                        unprocessed     ?          1 -     0.000 s      
+[224] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_legal                                    proven          ADcustom14  Infinite  0.000 s   
+[225] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_legal:witness1                           unprocessed     ?          1 -     0.000 s      
+[226] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_host_lock                                proven          ADcustom14  Infinite  0.000 s   
+[227] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_host_lock:witness1                       unprocessed     ?          1 -     0.000 s      
+[228] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_host_lock:precondition1                  unprocessed     ?          1 -     0.000 s      
+[229] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_lock                                proven          ADcustom14  Infinite  0.000 s   
+[230] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_lock:witness1                       unprocessed     ?          1 -     0.000 s      
+[231] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_lock:precondition1                  unprocessed     ?          1 -     0.000 s      
+[232] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_free_stay                                proven          ADcustom14  Infinite  0.000 s   
+[233] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_free_stay:witness1                       unprocessed     ?          1 -     0.000 s      
+[234] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_free_stay:precondition1                  unprocessed     ?          1 -     0.000 s      
+[235] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_host_keep                                proven          ADcustom14  Infinite  0.000 s   
+[236] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_host_keep:witness1                       unprocessed     ?          1 -     0.000 s      
+[237] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_host_keep:precondition1                  unprocessed     ?          1 -     0.000 s      
+[238] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_host_release                             proven          ADcustom14  Infinite  0.000 s   
+[239] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_host_release:witness1                    unprocessed     ?          1 -     0.000 s      
+[240] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_host_release:precondition1               unprocessed     ?          1 -     0.000 s      
+[241] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_keep                                proven          ADcustom14  Infinite  0.000 s   
+[242] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_keep:witness1                       unprocessed     ?          1 -     0.000 s      
+[243] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_keep:precondition1                  unprocessed     ?          1 -     0.000 s      
+[244] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_release                             proven          ADcustom14  Infinite  0.000 s   
+[245] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_release:witness1                    unprocessed     ?          1 -     0.000 s      
+[246] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_release:precondition1               unprocessed     ?          1 -     0.000 s      
+[247] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_no_steal                                 proven          ADcustom14  Infinite  0.000 s   
+[248] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_no_steal:witness1                        unprocessed     ?          1 -     0.000 s      
+[249] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_no_steal:precondition1                   unprocessed     ?          1 -     0.000 s      
+[250] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_status_sel                          proven          PRE    Infinite    0.000 s      
+[251] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_status_sel:witness1                 unprocessed     ?          1 -     0.000 s      
+[252] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_status_sel:precondition1            unprocessed     ?          1 -     0.000 s      
+[253] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_status_own                          proven          ADcustom14  Infinite  0.000 s   
+[254] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_status_own:witness1                 unprocessed     ?          1 -     0.000 s      
+[255] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_status_own:precondition1            unprocessed     ?          1 -     0.000 s      
+[256] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_status_get                          proven          ADcustom14  Infinite  0.000 s   
+[257] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_status_get:witness1                 unprocessed     ?          1 -     0.000 s      
+[258] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_status_get:precondition1            unprocessed     ?          1 -     0.000 s      
+[259] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_status_host                         proven          ADcustom14  Infinite  0.000 s   
+[260] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_status_host:witness1                unprocessed     ?          1 -     0.000 s      
+[261] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_status_host:precondition1           unprocessed     ?          1 -     0.000 s      
+[262] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_status_lost                         proven          ADcustom14  Infinite  0.000 s   
+[263] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_status_lost:witness1                unprocessed     ?          1 -     0.000 s      
+[264] xgate_top.risc.semaphore_[5].sbit.u_semaphore_bit_sva.a_risc_status_lost:precondition1           unprocessed     ?          1 -     0.000 s      
+[265] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_rst                                      proven          ADcustom14  Infinite  0.000 s   
+[266] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_rst:witness1                             unprocessed     ?          1 -     0.000 s      
+[267] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_rst:precondition1                        unprocessed     ?          1 -     0.000 s      
+[268] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_legal                                    proven          ADcustom14  Infinite  0.000 s   
+[269] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_legal:witness1                           unprocessed     ?          1 -     0.000 s      
+[270] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_host_lock                                proven          ADcustom14  Infinite  0.000 s   
+[271] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_host_lock:witness1                       unprocessed     ?          1 -     0.000 s      
+[272] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_host_lock:precondition1                  unprocessed     ?          1 -     0.000 s      
+[273] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_lock                                proven          ADcustom14  Infinite  0.000 s   
+[274] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_lock:witness1                       unprocessed     ?          1 -     0.000 s      
+[275] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_lock:precondition1                  unprocessed     ?          1 -     0.000 s      
+[276] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_free_stay                                proven          ADcustom14  Infinite  0.000 s   
+[277] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_free_stay:witness1                       unprocessed     ?          1 -     0.000 s      
+[278] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_free_stay:precondition1                  unprocessed     ?          1 -     0.000 s      
+[279] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_host_keep                                proven          ADcustom14  Infinite  0.000 s   
+[280] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_host_keep:witness1                       unprocessed     ?          1 -     0.000 s      
+[281] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_host_keep:precondition1                  unprocessed     ?          1 -     0.000 s      
+[282] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_host_release                             proven          ADcustom14  Infinite  0.000 s   
+[283] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_host_release:witness1                    unprocessed     ?          1 -     0.000 s      
+[284] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_host_release:precondition1               unprocessed     ?          1 -     0.000 s      
+[285] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_keep                                proven          ADcustom14  Infinite  0.000 s   
+[286] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_keep:witness1                       unprocessed     ?          1 -     0.000 s      
+[287] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_keep:precondition1                  unprocessed     ?          1 -     0.000 s      
+[288] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_release                             proven          ADcustom14  Infinite  0.000 s   
+[289] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_release:witness1                    unprocessed     ?          1 -     0.000 s      
+[290] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_release:precondition1               unprocessed     ?          1 -     0.000 s      
+[291] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_no_steal                                 proven          ADcustom14  Infinite  0.000 s   
+[292] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_no_steal:witness1                        unprocessed     ?          1 -     0.000 s      
+[293] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_no_steal:precondition1                   unprocessed     ?          1 -     0.000 s      
+[294] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_status_sel                          proven          PRE    Infinite    0.000 s      
+[295] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_status_sel:witness1                 unprocessed     ?          1 -     0.000 s      
+[296] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_status_sel:precondition1            unprocessed     ?          1 -     0.000 s      
+[297] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_status_own                          proven          ADcustom14  Infinite  0.000 s   
+[298] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_status_own:witness1                 unprocessed     ?          1 -     0.000 s      
+[299] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_status_own:precondition1            unprocessed     ?          1 -     0.000 s      
+[300] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_status_get                          proven          ADcustom14  Infinite  0.000 s   
+[301] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_status_get:witness1                 unprocessed     ?          1 -     0.000 s      
+[302] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_status_get:precondition1            unprocessed     ?          1 -     0.000 s      
+[303] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_status_host                         proven          ADcustom14  Infinite  0.000 s   
+[304] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_status_host:witness1                unprocessed     ?          1 -     0.000 s      
+[305] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_status_host:precondition1           unprocessed     ?          1 -     0.000 s      
+[306] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_status_lost                         proven          ADcustom14  Infinite  0.000 s   
+[307] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_status_lost:witness1                unprocessed     ?          1 -     0.000 s      
+[308] xgate_top.risc.semaphore_[6].sbit.u_semaphore_bit_sva.a_risc_status_lost:precondition1           unprocessed     ?          1 -     0.000 s      
+[309] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_rst                                      proven          ADcustom14  Infinite  0.000 s   
+[310] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_rst:witness1                             unprocessed     ?          1 -     0.000 s      
+[311] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_rst:precondition1                        unprocessed     ?          1 -     0.000 s      
+[312] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_legal                                    proven          ADcustom14  Infinite  0.000 s   
+[313] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_legal:witness1                           unprocessed     ?          1 -     0.000 s      
+[314] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_host_lock                                proven          ADcustom14  Infinite  0.000 s   
+[315] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_host_lock:witness1                       unprocessed     ?          1 -     0.000 s      
+[316] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_host_lock:precondition1                  unprocessed     ?          1 -     0.000 s      
+[317] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_lock                                proven          ADcustom14  Infinite  0.000 s   
+[318] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_lock:witness1                       unprocessed     ?          1 -     0.000 s      
+[319] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_lock:precondition1                  unprocessed     ?          1 -     0.000 s      
+[320] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_free_stay                                proven          ADcustom14  Infinite  0.000 s   
+[321] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_free_stay:witness1                       unprocessed     ?          1 -     0.000 s      
+[322] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_free_stay:precondition1                  unprocessed     ?          1 -     0.000 s      
+[323] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_host_keep                                proven          ADcustom14  Infinite  0.000 s   
+[324] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_host_keep:witness1                       unprocessed     ?          1 -     0.000 s      
+[325] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_host_keep:precondition1                  unprocessed     ?          1 -     0.000 s      
+[326] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_host_release                             proven          ADcustom14  Infinite  0.000 s   
+[327] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_host_release:witness1                    unprocessed     ?          1 -     0.000 s      
+[328] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_host_release:precondition1               unprocessed     ?          1 -     0.000 s      
+[329] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_keep                                proven          ADcustom14  Infinite  0.000 s   
+[330] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_keep:witness1                       unprocessed     ?          1 -     0.000 s      
+[331] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_keep:precondition1                  unprocessed     ?          1 -     0.000 s      
+[332] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_release                             proven          ADcustom14  Infinite  0.000 s   
+[333] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_release:witness1                    unprocessed     ?          1 -     0.000 s      
+[334] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_release:precondition1               unprocessed     ?          1 -     0.000 s      
+[335] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_no_steal                                 proven          ADcustom14  Infinite  0.000 s   
+[336] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_no_steal:witness1                        unprocessed     ?          1 -     0.000 s      
+[337] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_no_steal:precondition1                   unprocessed     ?          1 -     0.000 s      
+[338] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_status_sel                          proven          PRE    Infinite    0.000 s      
+[339] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_status_sel:witness1                 unprocessed     ?          1 -     0.000 s      
+[340] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_status_sel:precondition1            unprocessed     ?          1 -     0.000 s      
+[341] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_status_own                          proven          ADcustom14  Infinite  0.000 s   
+[342] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_status_own:witness1                 unprocessed     ?          1 -     0.000 s      
+[343] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_status_own:precondition1            unprocessed     ?          1 -     0.000 s      
+[344] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_status_get                          proven          ADcustom14  Infinite  0.000 s   
+[345] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_status_get:witness1                 unprocessed     ?          1 -     0.000 s      
+[346] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_status_get:precondition1            unprocessed     ?          1 -     0.000 s      
+[347] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_status_host                         proven          ADcustom14  Infinite  0.000 s   
+[348] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_status_host:witness1                unprocessed     ?          1 -     0.000 s      
+[349] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_status_host:precondition1           unprocessed     ?          1 -     0.000 s      
+[350] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_status_lost                         proven          ADcustom14  Infinite  0.000 s   
+[351] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_status_lost:witness1                unprocessed     ?          1 -     0.000 s      
+[352] xgate_top.risc.semaphore_[7].sbit.u_semaphore_bit_sva.a_risc_status_lost:precondition1           unprocessed     ?          1 -     0.000 s      
+[353] xgate_top.risc.u_xgate_risc_sva.a_rst_state                                                      proven          ADcustom14  Infinite  0.000 s   
+[354] xgate_top.risc.u_xgate_risc_sva.a_rst_state:witness1                                             unprocessed     ?          1 -     0.000 s      
+[355] xgate_top.risc.u_xgate_risc_sva.a_rst_state:precondition1                                        unprocessed     ?          1 -     0.000 s      
+[356] xgate_top.risc.u_xgate_risc_sva.a_rst_xgchid                                                     proven          ADcustom14  Infinite  0.000 s   
+[357] xgate_top.risc.u_xgate_risc_sva.a_rst_xgchid:witness1                                            unprocessed     ?          1 -     0.000 s      
+[358] xgate_top.risc.u_xgate_risc_sva.a_rst_xgchid:precondition1                                       unprocessed     ?          1 -     0.000 s      
+[359] xgate_top.risc.u_xgate_risc_sva.a_rst_ccr                                                        proven          ADcustom14  Infinite  0.000 s   
+[360] xgate_top.risc.u_xgate_risc_sva.a_rst_ccr:witness1                                               unprocessed     ?          1 -     0.000 s      
+[361] xgate_top.risc.u_xgate_risc_sva.a_rst_ccr:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[362] xgate_top.risc.u_xgate_risc_sva.a_rst_pc                                                         proven          ADcustom14  Infinite  0.000 s   
+[363] xgate_top.risc.u_xgate_risc_sva.a_rst_pc:witness1                                                unprocessed     ?          1 -     0.000 s      
+[364] xgate_top.risc.u_xgate_risc_sva.a_rst_pc:precondition1                                           unprocessed     ?          1 -     0.000 s      
+[365] xgate_top.risc.u_xgate_risc_sva.a_rst_xgr                                                        proven          ADcustom14  Infinite  0.000 s   
+[366] xgate_top.risc.u_xgate_risc_sva.a_rst_xgr:witness1                                               unprocessed     ?          1 -     0.000 s      
+[367] xgate_top.risc.u_xgate_risc_sva.a_rst_xgr:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[368] xgate_top.risc.u_xgate_risc_sva.a_rst_xgif                                                       proven          ADcustom14  Infinite  0.000 s   
+[369] xgate_top.risc.u_xgate_risc_sva.a_rst_xgif:witness1                                              unprocessed     ?          1 -     0.000 s      
+[370] xgate_top.risc.u_xgate_risc_sva.a_rst_xgif:precondition1                                         unprocessed     ?          1 -     0.000 s      
+[371] xgate_top.risc.u_xgate_risc_sva.a_fsm_legal                                                      proven          ADcustom14  Infinite  0.000 s   
+[372] xgate_top.risc.u_xgate_risc_sva.a_fsm_legal:witness1                                             unprocessed     ?          1 -     0.000 s      
+[373] xgate_top.risc.u_xgate_risc_sva.a_fsm_stall                                                      proven          ADcustom14  Infinite  0.000 s   
+[374] xgate_top.risc.u_xgate_risc_sva.a_fsm_stall:witness1                                             unprocessed     ?          1 -     0.000 s      
+[375] xgate_top.risc.u_xgate_risc_sva.a_fsm_stall:precondition1                                        unprocessed     ?          1 -     0.000 s      
+[376] xgate_top.risc.u_xgate_risc_sva.a_fsm_idle_succ                                                  proven          ADcustom14  Infinite  0.000 s   
+[377] xgate_top.risc.u_xgate_risc_sva.a_fsm_idle_succ:witness1                                         unprocessed     ?          1 -     0.000 s      
+[378] xgate_top.risc.u_xgate_risc_sva.a_fsm_idle_succ:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[379] xgate_top.risc.u_xgate_risc_sva.a_fsm_boot1_succ                                                 proven          ADcustom14  Infinite  0.000 s   
+[380] xgate_top.risc.u_xgate_risc_sva.a_fsm_boot1_succ:witness1                                        unprocessed     ?          1 -     0.000 s      
+[381] xgate_top.risc.u_xgate_risc_sva.a_fsm_boot1_succ:precondition1                                   unprocessed     ?          1 -     0.000 s      
+[382] xgate_top.risc.u_xgate_risc_sva.a_fsm_boot2_succ                                                 proven          ADcustom14  Infinite  0.000 s   
+[383] xgate_top.risc.u_xgate_risc_sva.a_fsm_boot2_succ:witness1                                        unprocessed     ?          1 -     0.000 s      
+[384] xgate_top.risc.u_xgate_risc_sva.a_fsm_boot2_succ:precondition1                                   unprocessed     ?          1 -     0.000 s      
+[385] xgate_top.risc.u_xgate_risc_sva.a_fsm_boot3_succ                                                 proven          ADcustom14  Infinite  0.000 s   
+[386] xgate_top.risc.u_xgate_risc_sva.a_fsm_boot3_succ:witness1                                        unprocessed     ?          1 -     0.000 s      
+[387] xgate_top.risc.u_xgate_risc_sva.a_fsm_boot3_succ:precondition1                                   unprocessed     ?          1 -     0.000 s      
+[388] xgate_top.risc.u_xgate_risc_sva.a_fsm_stall_succ                                                 proven          ADcustom14  Infinite  0.000 s   
+[389] xgate_top.risc.u_xgate_risc_sva.a_fsm_stall_succ:witness1                                        unprocessed     ?          1 -     0.000 s      
+[390] xgate_top.risc.u_xgate_risc_sva.a_fsm_stall_succ:precondition1                                   unprocessed     ?          1 -     0.000 s      
+[391] xgate_top.risc.u_xgate_risc_sva.a_fsm_cont_succ                                                  proven          ADcustom14  Infinite  0.000 s   
+[392] xgate_top.risc.u_xgate_risc_sva.a_fsm_cont_succ:witness1                                         unprocessed     ?          1 -     0.000 s      
+[393] xgate_top.risc.u_xgate_risc_sva.a_fsm_cont_succ:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[394] xgate_top.risc.u_xgate_risc_sva.a_fsm_brk_succ                                                   proven          ADcustom14  Infinite  0.000 s   
+[395] xgate_top.risc.u_xgate_risc_sva.a_fsm_brk_succ:witness1                                          unprocessed     ?          1 -     0.000 s      
+[396] xgate_top.risc.u_xgate_risc_sva.a_fsm_brk_succ:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[397] xgate_top.risc.u_xgate_risc_sva.a_fsm_brk2_succ                                                  proven          ADcustom14  Infinite  0.000 s   
+[398] xgate_top.risc.u_xgate_risc_sva.a_fsm_brk2_succ:witness1                                         unprocessed     ?          1 -     0.000 s      
+[399] xgate_top.risc.u_xgate_risc_sva.a_fsm_brk2_succ:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[400] xgate_top.risc.u_xgate_risc_sva.a_fsm_ldi_succ                                                   proven          ADcustom14  Infinite  0.000 s   
+[401] xgate_top.risc.u_xgate_risc_sva.a_fsm_ldi_succ:witness1                                          unprocessed     ?          1 -     0.000 s      
+[402] xgate_top.risc.u_xgate_risc_sva.a_fsm_ldi_succ:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[403] xgate_top.risc.u_xgate_risc_sva.a_fsm_dbg_succ                                                   proven          ADcustom14  Infinite  0.000 s   
+[404] xgate_top.risc.u_xgate_risc_sva.a_fsm_dbg_succ:witness1                                          unprocessed     ?          1 -     0.000 s      
+[405] xgate_top.risc.u_xgate_risc_sva.a_fsm_dbg_succ:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[406] xgate_top.risc.u_xgate_risc_sva.a_fsm_chg_succ                                                   proven          ADcustom14  Infinite  0.000 s   
+[407] xgate_top.risc.u_xgate_risc_sva.a_fsm_chg_succ:witness1                                          unprocessed     ?          1 -     0.000 s      
+[408] xgate_top.risc.u_xgate_risc_sva.a_fsm_chg_succ:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[409] xgate_top.risc.u_xgate_risc_sva.a_idle_hold                                                      proven          ADcustom14  Infinite  0.000 s   
+[410] xgate_top.risc.u_xgate_risc_sva.a_idle_hold:witness1                                             unprocessed     ?          1 -     0.000 s      
+[411] xgate_top.risc.u_xgate_risc_sva.a_idle_hold:precondition1                                        unprocessed     ?          1 -     0.000 s      
+[412] xgate_top.risc.u_xgate_risc_sva.a_idle_start                                                     proven          ADcustom14  Infinite  0.000 s   
+[413] xgate_top.risc.u_xgate_risc_sva.a_idle_start:witness1                                            unprocessed     ?          1 -     0.000 s      
+[414] xgate_top.risc.u_xgate_risc_sva.a_idle_start:precondition1                                       unprocessed     ?          1 -     0.000 s      
+[415] xgate_top.risc.u_xgate_risc_sva.a_idle_no_bus                                                    proven          ADcustom14  Infinite  0.000 s   
+[416] xgate_top.risc.u_xgate_risc_sva.a_idle_no_bus:witness1                                           unprocessed     ?          1 -     0.000 s      
+[417] xgate_top.risc.u_xgate_risc_sva.a_idle_no_bus:precondition1                                      unprocessed     ?          1 -     0.000 s      
+[418] xgate_top.risc.u_xgate_risc_sva.a_disable_idle                                                   proven          ADcustom14  Infinite  0.000 s   
+[419] xgate_top.risc.u_xgate_risc_sva.a_disable_idle:witness1                                          unprocessed     ?          1 -     0.000 s      
+[420] xgate_top.risc.u_xgate_risc_sva.a_disable_idle:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[421] xgate_top.risc.u_xgate_risc_sva.a_boot1_addr                                                     proven          ADcustom14  Infinite  0.000 s   
+[422] xgate_top.risc.u_xgate_risc_sva.a_boot1_addr:witness1                                            unprocessed     ?          1 -     0.000 s      
+[423] xgate_top.risc.u_xgate_risc_sva.a_boot1_addr:precondition1                                       unprocessed     ?          1 -     0.000 s      
+[424] xgate_top.risc.u_xgate_risc_sva.a_boot2_addr                                                     proven          ADcustom14  Infinite  0.000 s   
+[425] xgate_top.risc.u_xgate_risc_sva.a_boot2_addr:witness1                                            unprocessed     ?          1 -     0.000 s      
+[426] xgate_top.risc.u_xgate_risc_sva.a_boot2_addr:precondition1                                       unprocessed     ?          1 -     0.000 s      
+[427] xgate_top.risc.u_xgate_risc_sva.a_boot_read                                                      proven          ADcustom14  Infinite  0.000 s   
+[428] xgate_top.risc.u_xgate_risc_sva.a_boot_read:witness1                                             unprocessed     ?          1 -     0.000 s      
+[429] xgate_top.risc.u_xgate_risc_sva.a_boot_read:precondition1                                        unprocessed     ?          1 -     0.000 s      
+[430] xgate_top.risc.u_xgate_risc_sva.a_boot_capture                                                   proven          ADcustom14  Infinite  0.000 s   
+[431] xgate_top.risc.u_xgate_risc_sva.a_boot_capture:witness1                                          unprocessed     ?          1 -     0.000 s      
+[432] xgate_top.risc.u_xgate_risc_sva.a_boot_capture:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[433] xgate_top.risc.u_xgate_risc_sva.a_load_data_hold                                                 proven          ADcustom14  Infinite  0.000 s   
+[434] xgate_top.risc.u_xgate_risc_sva.a_load_data_hold:witness1                                        unprocessed     ?          1 -     0.000 s      
+[435] xgate_top.risc.u_xgate_risc_sva.a_load_data_hold:precondition1                                   unprocessed     ?          1 -     0.000 s      
+[436] xgate_top.risc.u_xgate_risc_sva.a_boot_pc                                                        proven          ADcustom14  Infinite  0.000 s   
+[437] xgate_top.risc.u_xgate_risc_sva.a_boot_pc:witness1                                               unprocessed     ?          1 -     0.000 s      
+[438] xgate_top.risc.u_xgate_risc_sva.a_boot_pc:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[439] xgate_top.risc.u_xgate_risc_sva.a_boot_r1                                                        proven          ADcustom14  Infinite  0.000 s   
+[440] xgate_top.risc.u_xgate_risc_sva.a_boot_r1:witness1                                               unprocessed     ?          1 -     0.000 s      
+[441] xgate_top.risc.u_xgate_risc_sva.a_boot_r1:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[442] xgate_top.risc.u_xgate_risc_sva.a_boot_op                                                        proven          ADcustom14  Infinite  0.000 s   
+[443] xgate_top.risc.u_xgate_risc_sva.a_boot_op:witness1                                               unprocessed     ?          1 -     0.000 s      
+[444] xgate_top.risc.u_xgate_risc_sva.a_boot_op:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[445] xgate_top.risc.u_xgate_risc_sva.a_pc_on_bus                                                      proven          ADcustom14  Infinite  0.000 s   
+[446] xgate_top.risc.u_xgate_risc_sva.a_pc_on_bus:witness1                                             unprocessed     ?          1 -     0.000 s      
+[447] xgate_top.risc.u_xgate_risc_sva.a_pc_on_bus:precondition1                                        unprocessed     ?          1 -     0.000 s      
+[448] xgate_top.risc.u_xgate_risc_sva.a_store_in_cont                                                  proven          ADcustom14  Infinite  0.000 s   
+[449] xgate_top.risc.u_xgate_risc_sva.a_store_in_cont:witness1                                         unprocessed     ?          1 -     0.000 s      
+[450] xgate_top.risc.u_xgate_risc_sva.a_store_in_cont:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[451] xgate_top.risc.u_xgate_risc_sva.a_chid_track                                                     proven          ADcustom14  Infinite  0.000 s   
+[452] xgate_top.risc.u_xgate_risc_sva.a_chid_track:witness1                                            unprocessed     ?          1 -     0.000 s      
+[453] xgate_top.risc.u_xgate_risc_sva.a_chid_track:precondition1                                       unprocessed     ?          1 -     0.000 s      
+[454] xgate_top.risc.u_xgate_risc_sva.a_chid_hold                                                      proven          ADcustom14  Infinite  0.000 s   
+[455] xgate_top.risc.u_xgate_risc_sva.a_chid_hold:witness1                                             unprocessed     ?          1 -     0.000 s      
+[456] xgate_top.risc.u_xgate_risc_sva.a_chid_hold:precondition1                                        unprocessed     ?          1 -     0.000 s      
+[457] xgate_top.risc.u_xgate_risc_sva.a_chid_host                                                      proven          ADcustom14  Infinite  0.000 s   
+[458] xgate_top.risc.u_xgate_risc_sva.a_chid_host:witness1                                             unprocessed     ?          1 -     0.000 s      
+[459] xgate_top.risc.u_xgate_risc_sva.a_chid_host:precondition1                                        unprocessed     ?          1 -     0.000 s      
+[460] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_xgr_host_hi                                           proven          ADcustom14  Infinite  0.000 s   
+[461] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_xgr_host_hi:witness1                                  unprocessed     ?          1 -     0.000 s      
+[462] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_xgr_host_hi:precondition1                             unprocessed     ?          1 -     0.000 s      
+[463] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_xgr_host_hi                                           proven          ADcustom14  Infinite  0.000 s   
+[464] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_xgr_host_hi:witness1                                  unprocessed     ?          1 -     0.000 s      
+[465] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_xgr_host_hi:precondition1                             unprocessed     ?          1 -     0.000 s      
+[466] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_xgr_host_hi                                           proven          ADcustom14  Infinite  0.000 s   
+[467] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_xgr_host_hi:witness1                                  unprocessed     ?          1 -     0.000 s      
+[468] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_xgr_host_hi:precondition1                             unprocessed     ?          1 -     0.000 s      
+[469] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_xgr_host_hi                                           proven          ADcustom14  Infinite  0.000 s   
+[470] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_xgr_host_hi:witness1                                  unprocessed     ?          1 -     0.000 s      
+[471] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_xgr_host_hi:precondition1                             unprocessed     ?          1 -     0.000 s      
+[472] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_xgr_host_hi                                           proven          ADcustom14  Infinite  0.000 s   
+[473] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_xgr_host_hi:witness1                                  unprocessed     ?          1 -     0.000 s      
+[474] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_xgr_host_hi:precondition1                             unprocessed     ?          1 -     0.000 s      
+[475] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_xgr_host_hi                                           proven          ADcustom14  Infinite  0.000 s   
+[476] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_xgr_host_hi:witness1                                  unprocessed     ?          1 -     0.000 s      
+[477] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_xgr_host_hi:precondition1                             unprocessed     ?          1 -     0.000 s      
+[478] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_xgr_host_hi                                           proven          ADcustom14  Infinite  0.000 s   
+[479] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_xgr_host_hi:witness1                                  unprocessed     ?          1 -     0.000 s      
+[480] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_xgr_host_hi:precondition1                             unprocessed     ?          1 -     0.000 s      
+[481] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_xgr_host_lo                                           proven          ADcustom14  Infinite  0.000 s   
+[482] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_xgr_host_lo:witness1                                  unprocessed     ?          1 -     0.000 s      
+[483] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_xgr_host_lo:precondition1                             unprocessed     ?          1 -     0.000 s      
+[484] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_xgr_host_lo                                           proven          ADcustom14  Infinite  0.000 s   
+[485] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_xgr_host_lo:witness1                                  unprocessed     ?          1 -     0.000 s      
+[486] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_xgr_host_lo:precondition1                             unprocessed     ?          1 -     0.000 s      
+[487] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_xgr_host_lo                                           proven          ADcustom14  Infinite  0.000 s   
+[488] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_xgr_host_lo:witness1                                  unprocessed     ?          1 -     0.000 s      
+[489] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_xgr_host_lo:precondition1                             unprocessed     ?          1 -     0.000 s      
+[490] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_xgr_host_lo                                           proven          ADcustom14  Infinite  0.000 s   
+[491] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_xgr_host_lo:witness1                                  unprocessed     ?          1 -     0.000 s      
+[492] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_xgr_host_lo:precondition1                             unprocessed     ?          1 -     0.000 s      
+[493] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_xgr_host_lo                                           proven          ADcustom14  Infinite  0.000 s   
+[494] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_xgr_host_lo:witness1                                  unprocessed     ?          1 -     0.000 s      
+[495] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_xgr_host_lo:precondition1                             unprocessed     ?          1 -     0.000 s      
+[496] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_xgr_host_lo                                           proven          ADcustom14  Infinite  0.000 s   
+[497] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_xgr_host_lo:witness1                                  unprocessed     ?          1 -     0.000 s      
+[498] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_xgr_host_lo:precondition1                             unprocessed     ?          1 -     0.000 s      
+[499] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_xgr_host_lo                                           proven          ADcustom14  Infinite  0.000 s   
+[500] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_xgr_host_lo:witness1                                  unprocessed     ?          1 -     0.000 s      
+[501] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_xgr_host_lo:precondition1                             unprocessed     ?          1 -     0.000 s      
+[502] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_xgr_host_keep_hi                                      proven          ADcustom14  Infinite  0.000 s   
+[503] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_xgr_host_keep_hi:witness1                             unprocessed     ?          1 -     0.000 s      
+[504] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_xgr_host_keep_hi:precondition1                        unprocessed     ?          1 -     0.000 s      
+[505] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_xgr_host_keep_hi                                      proven          ADcustom14  Infinite  0.000 s   
+[506] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_xgr_host_keep_hi:witness1                             unprocessed     ?          1 -     0.000 s      
+[507] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_xgr_host_keep_hi:precondition1                        unprocessed     ?          1 -     0.000 s      
+[508] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_xgr_host_keep_hi                                      proven          ADcustom14  Infinite  0.000 s   
+[509] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_xgr_host_keep_hi:witness1                             unprocessed     ?          1 -     0.000 s      
+[510] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_xgr_host_keep_hi:precondition1                        unprocessed     ?          1 -     0.000 s      
+[511] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_xgr_host_keep_hi                                      proven          ADcustom14  Infinite  0.000 s   
+[512] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_xgr_host_keep_hi:witness1                             unprocessed     ?          1 -     0.000 s      
+[513] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_xgr_host_keep_hi:precondition1                        unprocessed     ?          1 -     0.000 s      
+[514] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_xgr_host_keep_hi                                      proven          ADcustom14  Infinite  0.000 s   
+[515] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_xgr_host_keep_hi:witness1                             unprocessed     ?          1 -     0.000 s      
+[516] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_xgr_host_keep_hi:precondition1                        unprocessed     ?          1 -     0.000 s      
+[517] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_xgr_host_keep_hi                                      proven          ADcustom14  Infinite  0.000 s   
+[518] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_xgr_host_keep_hi:witness1                             unprocessed     ?          1 -     0.000 s      
+[519] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_xgr_host_keep_hi:precondition1                        unprocessed     ?          1 -     0.000 s      
+[520] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_xgr_host_keep_hi                                      proven          ADcustom14  Infinite  0.000 s   
+[521] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_xgr_host_keep_hi:witness1                             unprocessed     ?          1 -     0.000 s      
+[522] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_xgr_host_keep_hi:precondition1                        unprocessed     ?          1 -     0.000 s      
+[523] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_xgr_host_keep_lo                                      proven          ADcustom14  Infinite  0.000 s   
+[524] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_xgr_host_keep_lo:witness1                             unprocessed     ?          1 -     0.000 s      
+[525] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_xgr_host_keep_lo:precondition1                        unprocessed     ?          1 -     0.000 s      
+[526] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_xgr_host_keep_lo                                      proven          ADcustom14  Infinite  0.000 s   
+[527] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_xgr_host_keep_lo:witness1                             unprocessed     ?          1 -     0.000 s      
+[528] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_xgr_host_keep_lo:precondition1                        unprocessed     ?          1 -     0.000 s      
+[529] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_xgr_host_keep_lo                                      proven          ADcustom14  Infinite  0.000 s   
+[530] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_xgr_host_keep_lo:witness1                             unprocessed     ?          1 -     0.000 s      
+[531] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_xgr_host_keep_lo:precondition1                        unprocessed     ?          1 -     0.000 s      
+[532] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_xgr_host_keep_lo                                      proven          ADcustom14  Infinite  0.000 s   
+[533] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_xgr_host_keep_lo:witness1                             unprocessed     ?          1 -     0.000 s      
+[534] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_xgr_host_keep_lo:precondition1                        unprocessed     ?          1 -     0.000 s      
+[535] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_xgr_host_keep_lo                                      proven          ADcustom14  Infinite  0.000 s   
+[536] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_xgr_host_keep_lo:witness1                             unprocessed     ?          1 -     0.000 s      
+[537] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_xgr_host_keep_lo:precondition1                        unprocessed     ?          1 -     0.000 s      
+[538] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_xgr_host_keep_lo                                      proven          ADcustom14  Infinite  0.000 s   
+[539] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_xgr_host_keep_lo:witness1                             unprocessed     ?          1 -     0.000 s      
+[540] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_xgr_host_keep_lo:precondition1                        unprocessed     ?          1 -     0.000 s      
+[541] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_xgr_host_keep_lo                                      proven          ADcustom14  Infinite  0.000 s   
+[542] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_xgr_host_keep_lo:witness1                             unprocessed     ?          1 -     0.000 s      
+[543] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_xgr_host_keep_lo:precondition1                        unprocessed     ?          1 -     0.000 s      
+[544] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_xgr_hold                                              proven          ADcustom14  Infinite  0.000 s   
+[545] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_xgr_hold:witness1                                     unprocessed     ?          1 -     0.000 s      
+[546] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_xgr_hold:precondition1                                unprocessed     ?          1 -     0.000 s      
+[547] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_xgr_hold                                              proven          ADcustom14  Infinite  0.000 s   
+[548] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_xgr_hold:witness1                                     unprocessed     ?          1 -     0.000 s      
+[549] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_xgr_hold:precondition1                                unprocessed     ?          1 -     0.000 s      
+[550] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_xgr_hold                                              proven          ADcustom14  Infinite  0.000 s   
+[551] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_xgr_hold:witness1                                     unprocessed     ?          1 -     0.000 s      
+[552] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_xgr_hold:precondition1                                unprocessed     ?          1 -     0.000 s      
+[553] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_xgr_hold                                              proven          ADcustom14  Infinite  0.000 s   
+[554] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_xgr_hold:witness1                                     unprocessed     ?          1 -     0.000 s      
+[555] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_xgr_hold:precondition1                                unprocessed     ?          1 -     0.000 s      
+[556] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_xgr_hold                                              proven          ADcustom14  Infinite  0.000 s   
+[557] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_xgr_hold:witness1                                     unprocessed     ?          1 -     0.000 s      
+[558] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_xgr_hold:precondition1                                unprocessed     ?          1 -     0.000 s      
+[559] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_xgr_hold                                              proven          ADcustom14  Infinite  0.000 s   
+[560] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_xgr_hold:witness1                                     unprocessed     ?          1 -     0.000 s      
+[561] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_xgr_hold:precondition1                                unprocessed     ?          1 -     0.000 s      
+[562] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_xgr_hold                                              proven          ADcustom14  Infinite  0.000 s   
+[563] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_xgr_hold:witness1                                     unprocessed     ?          1 -     0.000 s      
+[564] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_xgr_hold:precondition1                                unprocessed     ?          1 -     0.000 s      
+[565] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_tfr_rd_ccr                                            proven          ADcustom14  Infinite  0.000 s   
+[566] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_tfr_rd_ccr:witness1                                   unprocessed     ?          1 -     0.000 s      
+[567] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_tfr_rd_ccr:precondition1                              unprocessed     ?          1 -     0.000 s      
+[568] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_tfr_rd_ccr                                            proven          ADcustom14  Infinite  0.000 s   
+[569] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_tfr_rd_ccr:witness1                                   unprocessed     ?          1 -     0.000 s      
+[570] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_tfr_rd_ccr:precondition1                              unprocessed     ?          1 -     0.000 s      
+[571] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_tfr_rd_ccr                                            proven          ADcustom14  Infinite  0.000 s   
+[572] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_tfr_rd_ccr:witness1                                   unprocessed     ?          1 -     0.000 s      
+[573] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_tfr_rd_ccr:precondition1                              unprocessed     ?          1 -     0.000 s      
+[574] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_tfr_rd_ccr                                            proven          ADcustom14  Infinite  0.000 s   
+[575] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_tfr_rd_ccr:witness1                                   unprocessed     ?          1 -     0.000 s      
+[576] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_tfr_rd_ccr:precondition1                              unprocessed     ?          1 -     0.000 s      
+[577] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_tfr_rd_ccr                                            proven          ADcustom14  Infinite  0.000 s   
+[578] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_tfr_rd_ccr:witness1                                   unprocessed     ?          1 -     0.000 s      
+[579] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_tfr_rd_ccr:precondition1                              unprocessed     ?          1 -     0.000 s      
+[580] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_tfr_rd_ccr                                            proven          ADcustom14  Infinite  0.000 s   
+[581] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_tfr_rd_ccr:witness1                                   unprocessed     ?          1 -     0.000 s      
+[582] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_tfr_rd_ccr:precondition1                              unprocessed     ?          1 -     0.000 s      
+[583] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_tfr_rd_ccr                                            proven          ADcustom14  Infinite  0.000 s   
+[584] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_tfr_rd_ccr:witness1                                   unprocessed     ?          1 -     0.000 s      
+[585] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_tfr_rd_ccr:precondition1                              unprocessed     ?          1 -     0.000 s      
+[586] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_nop_xgr                                               proven          ADcustom14  Infinite  0.000 s   
+[587] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_nop_xgr:witness1                                      unprocessed     ?          1 -     0.000 s      
+[588] xgate_top.risc.u_xgate_risc_sva.g_xgr[1].a_nop_xgr:precondition1                                 unprocessed     ?          1 -     0.000 s      
+[589] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_nop_xgr                                               proven          ADcustom14  Infinite  0.000 s   
+[590] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_nop_xgr:witness1                                      unprocessed     ?          1 -     0.000 s      
+[591] xgate_top.risc.u_xgate_risc_sva.g_xgr[2].a_nop_xgr:precondition1                                 unprocessed     ?          1 -     0.000 s      
+[592] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_nop_xgr                                               proven          ADcustom14  Infinite  0.000 s   
+[593] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_nop_xgr:witness1                                      unprocessed     ?          1 -     0.000 s      
+[594] xgate_top.risc.u_xgate_risc_sva.g_xgr[3].a_nop_xgr:precondition1                                 unprocessed     ?          1 -     0.000 s      
+[595] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_nop_xgr                                               proven          ADcustom14  Infinite  0.000 s   
+[596] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_nop_xgr:witness1                                      unprocessed     ?          1 -     0.000 s      
+[597] xgate_top.risc.u_xgate_risc_sva.g_xgr[4].a_nop_xgr:precondition1                                 unprocessed     ?          1 -     0.000 s      
+[598] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_nop_xgr                                               proven          ADcustom14  Infinite  0.000 s   
+[599] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_nop_xgr:witness1                                      unprocessed     ?          1 -     0.000 s      
+[600] xgate_top.risc.u_xgate_risc_sva.g_xgr[5].a_nop_xgr:precondition1                                 unprocessed     ?          1 -     0.000 s      
+[601] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_nop_xgr                                               proven          ADcustom14  Infinite  0.000 s   
+[602] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_nop_xgr:witness1                                      unprocessed     ?          1 -     0.000 s      
+[603] xgate_top.risc.u_xgate_risc_sva.g_xgr[6].a_nop_xgr:precondition1                                 unprocessed     ?          1 -     0.000 s      
+[604] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_nop_xgr                                               proven          ADcustom14  Infinite  0.000 s   
+[605] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_nop_xgr:witness1                                      unprocessed     ?          1 -     0.000 s      
+[606] xgate_top.risc.u_xgate_risc_sva.g_xgr[7].a_nop_xgr:precondition1                                 unprocessed     ?          1 -     0.000 s      
+[607] xgate_top.risc.u_xgate_risc_sva.a_pc_host_hi                                                     proven          ADcustom14  Infinite  0.000 s   
+[608] xgate_top.risc.u_xgate_risc_sva.a_pc_host_hi:witness1                                            unprocessed     ?          1 -     0.000 s      
+[609] xgate_top.risc.u_xgate_risc_sva.a_pc_host_hi:precondition1                                       unprocessed     ?          1 -     0.000 s      
+[610] xgate_top.risc.u_xgate_risc_sva.a_pc_host_lo                                                     proven          ADcustom14  Infinite  0.000 s   
+[611] xgate_top.risc.u_xgate_risc_sva.a_pc_host_lo:witness1                                            unprocessed     ?          1 -     0.000 s      
+[612] xgate_top.risc.u_xgate_risc_sva.a_pc_host_lo:precondition1                                       unprocessed     ?          1 -     0.000 s      
+[613] xgate_top.risc.u_xgate_risc_sva.a_pc_host_keep_hi                                                proven          ADcustom14  Infinite  0.000 s   
+[614] xgate_top.risc.u_xgate_risc_sva.a_pc_host_keep_hi:witness1                                       unprocessed     ?          1 -     0.000 s      
+[615] xgate_top.risc.u_xgate_risc_sva.a_pc_host_keep_hi:precondition1                                  unprocessed     ?          1 -     0.000 s      
+[616] xgate_top.risc.u_xgate_risc_sva.a_pc_host_keep_lo                                                proven          ADcustom14  Infinite  0.000 s   
+[617] xgate_top.risc.u_xgate_risc_sva.a_pc_host_keep_lo:witness1                                       unprocessed     ?          1 -     0.000 s      
+[618] xgate_top.risc.u_xgate_risc_sva.a_pc_host_keep_lo:precondition1                                  unprocessed     ?          1 -     0.000 s      
+[619] xgate_top.risc.u_xgate_risc_sva.a_pc_hold                                                        proven          ADcustom14  Infinite  0.000 s   
+[620] xgate_top.risc.u_xgate_risc_sva.a_pc_hold:witness1                                               unprocessed     ?          1 -     0.000 s      
+[621] xgate_top.risc.u_xgate_risc_sva.a_pc_hold:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[622] xgate_top.risc.u_xgate_risc_sva.a_ccr_host                                                       proven          ADcustom14  Infinite  0.000 s   
+[623] xgate_top.risc.u_xgate_risc_sva.a_ccr_host:witness1                                              unprocessed     ?          1 -     0.000 s      
+[624] xgate_top.risc.u_xgate_risc_sva.a_ccr_host:precondition1                                         unprocessed     ?          1 -     0.000 s      
+[625] xgate_top.risc.u_xgate_risc_sva.a_ccr_hold                                                       proven          ADcustom14  Infinite  0.000 s   
+[626] xgate_top.risc.u_xgate_risc_sva.a_ccr_hold:witness1                                              unprocessed     ?          1 -     0.000 s      
+[627] xgate_top.risc.u_xgate_risc_sva.a_ccr_hold:precondition1                                         unprocessed     ?          1 -     0.000 s      
+[628] xgate_top.risc.u_xgate_risc_sva.a_op_hold                                                        proven          ADcustom14  Infinite  0.000 s   
+[629] xgate_top.risc.u_xgate_risc_sva.a_op_hold:witness1                                               unprocessed     ?          1 -     0.000 s      
+[630] xgate_top.risc.u_xgate_risc_sva.a_op_hold:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[631] xgate_top.risc.u_xgate_risc_sva.a_nop_pc                                                         proven          ADcustom14  Infinite  0.000 s   
+[632] xgate_top.risc.u_xgate_risc_sva.a_nop_pc:witness1                                                unprocessed     ?          1 -     0.000 s      
+[633] xgate_top.risc.u_xgate_risc_sva.a_nop_pc:precondition1                                           unprocessed     ?          1 -     0.000 s      
+[634] xgate_top.risc.u_xgate_risc_sva.a_nop_ccr                                                        proven          ADcustom14  Infinite  0.000 s   
+[635] xgate_top.risc.u_xgate_risc_sva.a_nop_ccr:witness1                                               unprocessed     ?          1 -     0.000 s      
+[636] xgate_top.risc.u_xgate_risc_sva.a_nop_ccr:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[637] xgate_top.risc.u_xgate_risc_sva.a_brk_state                                                      proven          ADcustom14  Infinite  0.000 s   
+[638] xgate_top.risc.u_xgate_risc_sva.a_brk_state:witness1                                             unprocessed     ?          1 -     0.000 s      
+[639] xgate_top.risc.u_xgate_risc_sva.a_brk_state:precondition1                                        unprocessed     ?          1 -     0.000 s      
+[640] xgate_top.risc.u_xgate_risc_sva.a_brk_pc                                                         proven          ADcustom14  Infinite  0.000 s   
+[641] xgate_top.risc.u_xgate_risc_sva.a_brk_pc:witness1                                                unprocessed     ?          1 -     0.000 s      
+[642] xgate_top.risc.u_xgate_risc_sva.a_brk_pc:precondition1                                           unprocessed     ?          1 -     0.000 s      
+[643] xgate_top.risc.u_xgate_risc_sva.a_brk_dbg                                                        proven          ADcustom14  Infinite  0.000 s   
+[644] xgate_top.risc.u_xgate_risc_sva.a_brk_dbg:witness1                                               unprocessed     ?          1 -     0.000 s      
+[645] xgate_top.risc.u_xgate_risc_sva.a_brk_dbg:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[646] xgate_top.risc.u_xgate_risc_sva.a_brk_swerr                                                      proven          ADcustom14  Infinite  0.000 s   
+[647] xgate_top.risc.u_xgate_risc_sva.a_brk_swerr:witness1                                             unprocessed     ?          1 -     0.000 s      
+[648] xgate_top.risc.u_xgate_risc_sva.a_brk_swerr:precondition1                                        unprocessed     ?          1 -     0.000 s      
+[649] xgate_top.risc.u_xgate_risc_sva.a_rts_idle                                                       proven          ADcustom14  Infinite  0.000 s   
+[650] xgate_top.risc.u_xgate_risc_sva.a_rts_idle:witness1                                              unprocessed     ?          1 -     0.000 s      
+[651] xgate_top.risc.u_xgate_risc_sva.a_rts_idle:precondition1                                         unprocessed     ?          1 -     0.000 s      
+[652] xgate_top.risc.u_xgate_risc_sva.a_sif_set                                                        proven          Ncustom2  Infinite  1.000 s     
+[653] xgate_top.risc.u_xgate_risc_sva.a_sif_set:witness1                                               unprocessed     ?          1 -     0.000 s      
+[654] xgate_top.risc.u_xgate_risc_sva.a_sif_set:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[655] xgate_top.risc.u_xgate_risc_sva.a_sifr_set                                                       proven          Ncustom2  Infinite  0.000 s     
+[656] xgate_top.risc.u_xgate_risc_sva.a_sifr_set:witness1                                              unprocessed     ?          1 -     0.000 s      
+[657] xgate_top.risc.u_xgate_risc_sva.a_sifr_set:precondition1                                         unprocessed     ?          1 -     0.000 s      
+[658] xgate_top.risc.u_xgate_risc_sva.a_par_flags                                                      proven          ADcustom14  Infinite  0.000 s   
+[659] xgate_top.risc.u_xgate_risc_sva.a_par_flags:witness1                                             unprocessed     ?          1 -     0.000 s      
+[660] xgate_top.risc.u_xgate_risc_sva.a_par_flags:precondition1                                        unprocessed     ?          1 -     0.000 s      
+[661] xgate_top.risc.u_xgate_risc_sva.a_tfr_ccr_rs                                                     proven          ADcustom14  Infinite  0.000 s   
+[662] xgate_top.risc.u_xgate_risc_sva.a_tfr_ccr_rs:witness1                                            unprocessed     ?          1 -     0.000 s      
+[663] xgate_top.risc.u_xgate_risc_sva.a_tfr_ccr_rs:precondition1                                       unprocessed     ?          1 -     0.000 s      
+[664] xgate_top.risc.u_xgate_risc_sva.a_ssem_carry                                                     proven          ADcustom14  Infinite  0.000 s   
+[665] xgate_top.risc.u_xgate_risc_sva.a_ssem_carry:witness1                                            unprocessed     ?          1 -     0.000 s      
+[666] xgate_top.risc.u_xgate_risc_sva.a_ssem_carry:precondition1                                       unprocessed     ?          1 -     0.000 s      
+[667] xgate_top.risc.u_xgate_risc_sva.a_opcerr_state                                                   proven          ADcustom14  Infinite  0.000 s   
+[668] xgate_top.risc.u_xgate_risc_sva.a_opcerr_state:witness1                                          unprocessed     ?          1 -     0.000 s      
+[669] xgate_top.risc.u_xgate_risc_sva.a_opcerr_state:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[670] xgate_top.risc.u_xgate_risc_sva.a_opcerr_flags                                                   proven          ADcustom14  Infinite  0.000 s   
+[671] xgate_top.risc.u_xgate_risc_sva.a_opcerr_flags:witness1                                          unprocessed     ?          1 -     0.000 s      
+[672] xgate_top.risc.u_xgate_risc_sva.a_opcerr_flags:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[673] xgate_top.risc.u_xgate_risc_sva.a_xgif_rise_cont                                                 proven          N      Infinite    2.000 s      
+[674] xgate_top.risc.u_xgate_risc_sva.a_xgif_rise_cont:witness1                                        unprocessed     ?          1 -     0.000 s      
+[675] xgate_top.risc.u_xgate_risc_sva.a_xgif_rise_cont:precondition1                                   unprocessed     ?          1 -     0.000 s      
+[676] xgate_top.risc.u_xgate_risc_sva.a_xgif_rise_one                                                  undetermined    Ncustom2     18 -   3.000 s     
+[677] xgate_top.risc.u_xgate_risc_sva.a_xgif_rise_one:witness1                                         unprocessed     ?          1 -     0.000 s      
+[678] xgate_top.risc.u_xgate_risc_sva.g_xgif[0].a_xgif_no_fall                                         proven          ADcustom14  Infinite  0.000 s   
+[679] xgate_top.risc.u_xgate_risc_sva.g_xgif[0].a_xgif_no_fall:witness1                                unprocessed     ?          1 -     0.000 s      
+[680] xgate_top.risc.u_xgate_risc_sva.g_xgif[0].a_xgif_no_fall:precondition1                           unprocessed     ?          1 -     0.000 s      
+[681] xgate_top.risc.u_xgate_risc_sva.g_xgif[1].a_xgif_no_fall                                         proven          ADcustom14  Infinite  0.000 s   
+[682] xgate_top.risc.u_xgate_risc_sva.g_xgif[1].a_xgif_no_fall:witness1                                unprocessed     ?          1 -     0.000 s      
+[683] xgate_top.risc.u_xgate_risc_sva.g_xgif[1].a_xgif_no_fall:precondition1                           unprocessed     ?          1 -     0.000 s      
+[684] xgate_top.risc.u_xgate_risc_sva.g_xgif[2].a_xgif_no_fall                                         proven          ADcustom14  Infinite  0.000 s   
+[685] xgate_top.risc.u_xgate_risc_sva.g_xgif[2].a_xgif_no_fall:witness1                                unprocessed     ?          1 -     0.000 s      
+[686] xgate_top.risc.u_xgate_risc_sva.g_xgif[2].a_xgif_no_fall:precondition1                           unprocessed     ?          1 -     0.000 s      
+[687] xgate_top.risc.u_xgate_risc_sva.g_xgif[3].a_xgif_no_fall                                         proven          ADcustom14  Infinite  0.000 s   
+[688] xgate_top.risc.u_xgate_risc_sva.g_xgif[3].a_xgif_no_fall:witness1                                unprocessed     ?          1 -     0.000 s      
+[689] xgate_top.risc.u_xgate_risc_sva.g_xgif[3].a_xgif_no_fall:precondition1                           unprocessed     ?          1 -     0.000 s      
+[690] xgate_top.risc.u_xgate_risc_sva.g_xgif[4].a_xgif_no_fall                                         proven          ADcustom14  Infinite  0.000 s   
+[691] xgate_top.risc.u_xgate_risc_sva.g_xgif[4].a_xgif_no_fall:witness1                                unprocessed     ?          1 -     0.000 s      
+[692] xgate_top.risc.u_xgate_risc_sva.g_xgif[4].a_xgif_no_fall:precondition1                           unprocessed     ?          1 -     0.000 s      
+[693] xgate_top.risc.u_xgate_risc_sva.g_xgif[5].a_xgif_no_fall                                         proven          ADcustom14  Infinite  0.000 s   
+[694] xgate_top.risc.u_xgate_risc_sva.g_xgif[5].a_xgif_no_fall:witness1                                unprocessed     ?          1 -     0.000 s      
+[695] xgate_top.risc.u_xgate_risc_sva.g_xgif[5].a_xgif_no_fall:precondition1                           unprocessed     ?          1 -     0.000 s      
+[696] xgate_top.risc.u_xgate_risc_sva.g_xgif[6].a_xgif_no_fall                                         proven          ADcustom14  Infinite  0.000 s   
+[697] xgate_top.risc.u_xgate_risc_sva.g_xgif[6].a_xgif_no_fall:witness1                                unprocessed     ?          1 -     0.000 s      
+[698] xgate_top.risc.u_xgate_risc_sva.g_xgif[6].a_xgif_no_fall:precondition1                           unprocessed     ?          1 -     0.000 s      
+[699] xgate_top.risc.u_xgate_risc_sva.g_xgif[7].a_xgif_no_fall                                         proven          ADcustom14  Infinite  0.000 s   
+[700] xgate_top.risc.u_xgate_risc_sva.g_xgif[7].a_xgif_no_fall:witness1                                unprocessed     ?          1 -     0.000 s      
+[701] xgate_top.risc.u_xgate_risc_sva.g_xgif[7].a_xgif_no_fall:precondition1                           unprocessed     ?          1 -     0.000 s      
+[702] xgate_top.risc.u_xgate_risc_sva.g_xgif[0].a_xgif_clear                                           proven          ADcustom14  Infinite  0.000 s   
+[703] xgate_top.risc.u_xgate_risc_sva.g_xgif[0].a_xgif_clear:witness1                                  unprocessed     ?          1 -     0.000 s      
+[704] xgate_top.risc.u_xgate_risc_sva.g_xgif[0].a_xgif_clear:precondition1                             unprocessed     ?          1 -     0.000 s      
+[705] xgate_top.risc.u_xgate_risc_sva.g_xgif[1].a_xgif_clear                                           proven          ADcustom14  Infinite  0.000 s   
+[706] xgate_top.risc.u_xgate_risc_sva.g_xgif[1].a_xgif_clear:witness1                                  unprocessed     ?          1 -     0.000 s      
+[707] xgate_top.risc.u_xgate_risc_sva.g_xgif[1].a_xgif_clear:precondition1                             unprocessed     ?          1 -     0.000 s      
+[708] xgate_top.risc.u_xgate_risc_sva.g_xgif[2].a_xgif_clear                                           proven          ADcustom14  Infinite  0.000 s   
+[709] xgate_top.risc.u_xgate_risc_sva.g_xgif[2].a_xgif_clear:witness1                                  unprocessed     ?          1 -     0.000 s      
+[710] xgate_top.risc.u_xgate_risc_sva.g_xgif[2].a_xgif_clear:precondition1                             unprocessed     ?          1 -     0.000 s      
+[711] xgate_top.risc.u_xgate_risc_sva.g_xgif[3].a_xgif_clear                                           proven          ADcustom14  Infinite  0.000 s   
+[712] xgate_top.risc.u_xgate_risc_sva.g_xgif[3].a_xgif_clear:witness1                                  unprocessed     ?          1 -     0.000 s      
+[713] xgate_top.risc.u_xgate_risc_sva.g_xgif[3].a_xgif_clear:precondition1                             unprocessed     ?          1 -     0.000 s      
+[714] xgate_top.risc.u_xgate_risc_sva.g_xgif[4].a_xgif_clear                                           proven          ADcustom14  Infinite  0.000 s   
+[715] xgate_top.risc.u_xgate_risc_sva.g_xgif[4].a_xgif_clear:witness1                                  unprocessed     ?          1 -     0.000 s      
+[716] xgate_top.risc.u_xgate_risc_sva.g_xgif[4].a_xgif_clear:precondition1                             unprocessed     ?          1 -     0.000 s      
+[717] xgate_top.risc.u_xgate_risc_sva.g_xgif[5].a_xgif_clear                                           proven          ADcustom14  Infinite  0.000 s   
+[718] xgate_top.risc.u_xgate_risc_sva.g_xgif[5].a_xgif_clear:witness1                                  unprocessed     ?          1 -     0.000 s      
+[719] xgate_top.risc.u_xgate_risc_sva.g_xgif[5].a_xgif_clear:precondition1                             unprocessed     ?          1 -     0.000 s      
+[720] xgate_top.risc.u_xgate_risc_sva.g_xgif[6].a_xgif_clear                                           proven          ADcustom14  Infinite  0.000 s   
+[721] xgate_top.risc.u_xgate_risc_sva.g_xgif[6].a_xgif_clear:witness1                                  unprocessed     ?          1 -     0.000 s      
+[722] xgate_top.risc.u_xgate_risc_sva.g_xgif[6].a_xgif_clear:precondition1                             unprocessed     ?          1 -     0.000 s      
+[723] xgate_top.risc.u_xgate_risc_sva.g_xgif[7].a_xgif_clear                                           proven          ADcustom14  Infinite  0.000 s   
+[724] xgate_top.risc.u_xgate_risc_sva.g_xgif[7].a_xgif_clear:witness1                                  unprocessed     ?          1 -     0.000 s      
+[725] xgate_top.risc.u_xgate_risc_sva.g_xgif[7].a_xgif_clear:precondition1                             unprocessed     ?          1 -     0.000 s      
+[726] xgate_top.risc.u_xgate_risc_sva.a_swerr_hold                                                     proven          ADcustom14  Infinite  0.000 s   
+[727] xgate_top.risc.u_xgate_risc_sva.a_swerr_hold:witness1                                            unprocessed     ?          1 -     0.000 s      
+[728] xgate_top.risc.u_xgate_risc_sva.a_swerr_hold:precondition1                                       unprocessed     ?          1 -     0.000 s      
+[729] xgate_top.risc.u_xgate_risc_sva.a_swerr_clear                                                    proven          ADcustom14  Infinite  0.000 s   
+[730] xgate_top.risc.u_xgate_risc_sva.a_swerr_clear:witness1                                           unprocessed     ?          1 -     0.000 s      
+[731] xgate_top.risc.u_xgate_risc_sva.a_swerr_clear:precondition1                                      unprocessed     ?          1 -     0.000 s      
+[732] xgate_top.risc.u_xgate_risc_sva.a_swerr_rise                                                     proven          ADcustom14  Infinite  0.000 s   
+[733] xgate_top.risc.u_xgate_risc_sva.a_swerr_rise:witness1                                            unprocessed     ?          1 -     0.000 s      
+[734] xgate_top.risc.u_xgate_risc_sva.a_swerr_rise:precondition1                                       unprocessed     ?          1 -     0.000 s      
+[735] xgate_top.risc.u_xgate_risc_sva.a_swirq_gated                                                    proven          PRE    Infinite    0.000 s      
+[736] xgate_top.risc.u_xgate_risc_sva.a_swirq_gated:witness1                                           unprocessed     ?          1 -     0.000 s      
+[737] xgate_top.risc.u_xgate_risc_sva.a_swirq_gated:precondition1                                      unprocessed     ?          1 -     0.000 s      
+[738] xgate_top.risc.u_xgate_risc_sva.a_swirq_on                                                       proven          PRE    Infinite    0.000 s      
+[739] xgate_top.risc.u_xgate_risc_sva.a_swirq_on:witness1                                              unprocessed     ?          1 -     0.000 s      
+[740] xgate_top.risc.u_xgate_risc_sva.a_swirq_on:precondition1                                         unprocessed     ?          1 -     0.000 s      
+[741] xgate_top.risc.u_xgate_risc_sva.a_dbg_clear                                                      proven          ADcustom14  Infinite  0.000 s   
+[742] xgate_top.risc.u_xgate_risc_sva.a_dbg_clear:witness1                                             unprocessed     ?          1 -     0.000 s      
+[743] xgate_top.risc.u_xgate_risc_sva.a_dbg_clear:precondition1                                        unprocessed     ?          1 -     0.000 s      
+[744] xgate_top.risc.u_xgate_risc_sva.a_dbg_hold                                                       proven          ADcustom14  Infinite  0.000 s   
+[745] xgate_top.risc.u_xgate_risc_sva.a_dbg_hold:witness1                                              unprocessed     ?          1 -     0.000 s      
+[746] xgate_top.risc.u_xgate_risc_sva.a_dbg_hold:precondition1                                         unprocessed     ?          1 -     0.000 s      
+[747] xgate_top.risc.u_xgate_risc_sva.a_dbg_rise                                                       proven          ADcustom14  Infinite  0.000 s   
+[748] xgate_top.risc.u_xgate_risc_sva.a_dbg_rise:witness1                                              unprocessed     ?          1 -     0.000 s      
+[749] xgate_top.risc.u_xgate_risc_sva.a_dbg_rise:precondition1                                         unprocessed     ?          1 -     0.000 s      
+[750] xgate_top.risc.u_xgate_risc_sva.a_dbg_ack_edge                                                   proven          ADcustom14  Infinite  0.000 s   
+[751] xgate_top.risc.u_xgate_risc_sva.a_dbg_ack_edge:witness1                                          unprocessed     ?          1 -     0.000 s      
+[752] xgate_top.risc.u_xgate_risc_sva.a_dbg_ack_edge:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[753] xgate_top.risc.u_xgate_risc_sva.a_dbg_ack_only                                                   proven          ADcustom14  Infinite  0.000 s   
+[754] xgate_top.risc.u_xgate_risc_sva.a_dbg_ack_only:witness1                                          unprocessed     ?          1 -     0.000 s      
+[755] xgate_top.risc.u_xgate_risc_sva.a_dbg_ack_only:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[756] xgate_top.risc.u_xgate_risc_sva.a_cmd_dbg_done                                                   proven          ADcustom14  Infinite  0.000 s   
+[757] xgate_top.risc.u_xgate_risc_sva.a_cmd_dbg_done:witness1                                          unprocessed     ?          1 -     0.000 s      
+[758] xgate_top.risc.u_xgate_risc_sva.a_cmd_dbg_done:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[759] xgate_top.risc.u_xgate_risc_sva.a_ss_xgss                                                        proven          ADcustom14  Infinite  0.000 s   
+[760] xgate_top.risc.u_xgate_risc_sva.a_ss_xgss:witness1                                               unprocessed     ?          1 -     0.000 s      
+[761] xgate_top.risc.u_xgate_risc_sva.a_ss_xgss:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[762] xgate_top.risc.u_xgate_risc_sva.a_ss_exit                                                        proven          ADcustom14  Infinite  0.000 s   
+[763] xgate_top.risc.u_xgate_risc_sva.a_ss_exit:witness1                                               unprocessed     ?          1 -     0.000 s      
+[764] xgate_top.risc.u_xgate_risc_sva.a_ss_exit:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[765] xgate_top.risc.u_xgate_risc_sva.a_ss_cause                                                       proven          ADcustom14  Infinite  0.000 s   
+[766] xgate_top.risc.u_xgate_risc_sva.a_ss_cause:witness1                                              unprocessed     ?          1 -     0.000 s      
+[767] xgate_top.risc.u_xgate_risc_sva.a_ss_cause:precondition1                                         unprocessed     ?          1 -     0.000 s      
+[768] xgate_top.risc.u_xgate_risc_sva.a_dbg_wait                                                       proven          ADcustom14  Infinite  0.000 s   
+[769] xgate_top.risc.u_xgate_risc_sva.a_dbg_wait:witness1                                              unprocessed     ?          1 -     0.000 s      
+[770] xgate_top.risc.u_xgate_risc_sva.a_dbg_wait:precondition1                                         unprocessed     ?          1 -     0.000 s      
+[771] xgate_top.risc.u_xgate_risc_sva.a_dbg_run                                                        proven          ADcustom14  Infinite  0.000 s   
+[772] xgate_top.risc.u_xgate_risc_sva.a_dbg_run:witness1                                               unprocessed     ?          1 -     0.000 s      
+[773] xgate_top.risc.u_xgate_risc_sva.a_dbg_run:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[774] xgate_top.risc.u_xgate_risc_sva.a_dbg_newpc                                                      proven          ADcustom14  Infinite  0.000 s   
+[775] xgate_top.risc.u_xgate_risc_sva.a_dbg_newpc:witness1                                             unprocessed     ?          1 -     0.000 s      
+[776] xgate_top.risc.u_xgate_risc_sva.a_dbg_newpc:precondition1                                        unprocessed     ?          1 -     0.000 s      
+[777] xgate_top.risc.u_xgate_risc_sva.a_dbg_chg                                                        proven          ADcustom14  Infinite  0.000 s   
+[778] xgate_top.risc.u_xgate_risc_sva.a_dbg_chg:witness1                                               unprocessed     ?          1 -     0.000 s      
+[779] xgate_top.risc.u_xgate_risc_sva.a_dbg_chg:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[780] xgate_top.risc.u_xgate_risc_sva.a_brk_wait                                                       proven          ADcustom14  Infinite  0.000 s   
+[781] xgate_top.risc.u_xgate_risc_sva.a_brk_wait:witness1                                              unprocessed     ?          1 -     0.000 s      
+[782] xgate_top.risc.u_xgate_risc_sva.a_brk_wait:precondition1                                         unprocessed     ?          1 -     0.000 s      
+[783] xgate_top.risc.u_xgate_risc_sva.a_brk_step                                                       proven          ADcustom14  Infinite  0.000 s   
+[784] xgate_top.risc.u_xgate_risc_sva.a_brk_step:witness1                                              unprocessed     ?          1 -     0.000 s      
+[785] xgate_top.risc.u_xgate_risc_sva.a_brk_step:precondition1                                         unprocessed     ?          1 -     0.000 s      
+[786] xgate_top.risc.u_xgate_risc_sva.a_brk_chg                                                        proven          ADcustom14  Infinite  0.000 s   
+[787] xgate_top.risc.u_xgate_risc_sva.a_brk_chg:witness1                                               unprocessed     ?          1 -     0.000 s      
+[788] xgate_top.risc.u_xgate_risc_sva.a_brk_chg:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[789] xgate_top.risc.u_xgate_risc_sva.a_chg_wait                                                       proven          ADcustom14  Infinite  0.000 s   
+[790] xgate_top.risc.u_xgate_risc_sva.a_chg_wait:witness1                                              unprocessed     ?          1 -     0.000 s      
+[791] xgate_top.risc.u_xgate_risc_sva.a_chg_wait:precondition1                                         unprocessed     ?          1 -     0.000 s      
+[792] xgate_top.risc.u_xgate_risc_sva.a_chg_boot                                                       proven          ADcustom14  Infinite  0.000 s   
+[793] xgate_top.risc.u_xgate_risc_sva.a_chg_boot:witness1                                              unprocessed     ?          1 -     0.000 s      
+[794] xgate_top.risc.u_xgate_risc_sva.a_chg_boot:precondition1                                         unprocessed     ?          1 -     0.000 s      
+[795] xgate_top.risc.u_xgate_risc_sva.a_chsm_legal                                                     proven          ADcustom14  Infinite  0.000 s   
+[796] xgate_top.risc.u_xgate_risc_sva.a_chsm_legal:witness1                                            unprocessed     ?          1 -     0.000 s      
+[797] xgate_top.risc.u_xgate_risc_sva.a_chsm_idle                                                      proven          ADcustom14  Infinite  0.000 s   
+[798] xgate_top.risc.u_xgate_risc_sva.a_chsm_idle:witness1                                             unprocessed     ?          1 -     0.000 s      
+[799] xgate_top.risc.u_xgate_risc_sva.a_chsm_idle:precondition1                                        unprocessed     ?          1 -     0.000 s      
+[800] xgate_top.risc.u_xgate_risc_sva.a_chsm_start                                                     proven          ADcustom14  Infinite  0.000 s   
+[801] xgate_top.risc.u_xgate_risc_sva.a_chsm_start:witness1                                            unprocessed     ?          1 -     0.000 s      
+[802] xgate_top.risc.u_xgate_risc_sva.a_chsm_start:precondition1                                       unprocessed     ?          1 -     0.000 s      
+[803] xgate_top.risc.u_xgate_risc_sva.a_chsm_test                                                      proven          ADcustom14  Infinite  0.000 s   
+[804] xgate_top.risc.u_xgate_risc_sva.a_chsm_test:witness1                                             unprocessed     ?          1 -     0.000 s      
+[805] xgate_top.risc.u_xgate_risc_sva.a_chsm_test:precondition1                                        unprocessed     ?          1 -     0.000 s      
+[806] xgate_top.risc.u_xgate_risc_sva.a_chsm_done                                                      proven          ADcustom14  Infinite  0.000 s   
+[807] xgate_top.risc.u_xgate_risc_sva.a_chsm_done:witness1                                             unprocessed     ?          1 -     0.000 s      
+[808] xgate_top.risc.u_xgate_risc_sva.a_chsm_done:precondition1                                        unprocessed     ?          1 -     0.000 s      
+[809] xgate_top.risc.u_xgate_risc_sva.a_chsm_wait                                                      proven          ADcustom14  Infinite  0.000 s   
+[810] xgate_top.risc.u_xgate_risc_sva.a_chsm_wait:witness1                                             unprocessed     ?          1 -     0.000 s      
+[811] xgate_top.risc.u_xgate_risc_sva.a_chsm_wait:precondition1                                        unprocessed     ?          1 -     0.000 s      
+[812] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_rst_ssreq                                             proven          ADcustom14  Infinite  0.000 s   
+[813] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_rst_ssreq:witness1                                    unprocessed     ?          1 -     0.000 s      
+[814] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_rst_ssreq:precondition1                               unprocessed     ?          1 -     0.000 s      
+[815] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_cyc_stb                                               proven          PRE    Infinite    0.000 s      
+[816] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_cyc_stb:witness1                                      unprocessed     ?          1 -     0.000 s      
+[817] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_no_bus_disabled                                       proven          PRE    Infinite    0.000 s      
+[818] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_no_bus_disabled:witness1                              unprocessed     ?          1 -     0.000 s      
+[819] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_no_bus_disabled:precondition1                         unprocessed     ?          1 -     0.000 s      
+[820] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_we_sel                                                proven          ADcustom14  Infinite  0.000 s   
+[821] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_we_sel:witness1                                       unprocessed     ?          1 -     0.000 s      
+[822] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_we_cyc                                                proven          ADcustom14  Infinite  0.000 s   
+[823] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_we_cyc:witness1                                       unprocessed     ?          1 -     0.000 s      
+[824] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_we_cyc:precondition1                                  unprocessed     ?          1 -     0.000 s      
+[825] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_dat_idle                                              proven          ADcustom14  Infinite  0.000 s   
+[826] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_dat_idle:witness1                                     unprocessed     ?          1 -     0.000 s      
+[827] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_dat_idle:precondition1                                unprocessed     ?          1 -     0.000 s      
+[828] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_byte_lane                                             proven          ADcustom14  Infinite  0.000 s   
+[829] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_byte_lane:witness1                                    unprocessed     ?          1 -     0.000 s      
+[830] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_byte_lane:precondition1                               unprocessed     ?          1 -     0.000 s      
+[831] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_ss_req_set                                            proven          ADcustom14  Infinite  0.000 s   
+[832] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_ss_req_set:witness1                                   unprocessed     ?          1 -     0.000 s      
+[833] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_ss_req_set:precondition1                              unprocessed     ?          1 -     0.000 s      
+[834] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_ss_req_keep                                           proven          ADcustom14  Infinite  0.000 s   
+[835] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_ss_req_keep:witness1                                  unprocessed     ?          1 -     0.000 s      
+[836] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_ss_req_keep:precondition1                             unprocessed     ?          1 -     0.000 s      
+[837] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_ss_req_done                                           proven          ADcustom14  Infinite  0.000 s   
+[838] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_ss_req_done:witness1                                  unprocessed     ?          1 -     0.000 s      
+[839] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_ss_req_done:precondition1                             unprocessed     ?          1 -     0.000 s      
+[840] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_ss_req_idle                                           proven          ADcustom14  Infinite  0.000 s   
+[841] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_ss_req_idle:witness1                                  unprocessed     ?          1 -     0.000 s      
+[842] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_ss_req_idle:precondition1                             unprocessed     ?          1 -     0.000 s      
+[843] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_ss_req_bus                                            proven          ADcustom14  Infinite  0.000 s   
+[844] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_ss_req_bus:witness1                                   unprocessed     ?          1 -     0.000 s      
+[845] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_ss_req_bus:precondition1                              unprocessed     ?          1 -     0.000 s      
+[846] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_ss_ack_pulse                                          proven          ADcustom14  Infinite  0.000 s   
+[847] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_ss_ack_pulse:witness1                                 unprocessed     ?          1 -     0.000 s      
+[848] xgate_top.wishbone_m.u_xgate_wbm_bus_sva.a_ss_ack_pulse:precondition1                            unprocessed     ?          1 -     0.000 s      
+[849] xgate_top.u_xgate_top_sva.a_rst_mctl                                                             proven          ADcustom14  Infinite  0.000 s   
+[850] xgate_top.u_xgate_top_sva.a_rst_mctl:witness1                                                    unprocessed     ?          1 -     0.000 s      
+[851] xgate_top.u_xgate_top_sva.a_rst_mctl:precondition1                                               unprocessed     ?          1 -     0.000 s      
+[852] xgate_top.u_xgate_top_sva.a_rst_xgvbr                                                            proven          ADcustom14  Infinite  0.000 s   
+[853] xgate_top.u_xgate_top_sva.a_rst_xgvbr:witness1                                                   unprocessed     ?          1 -     0.000 s      
+[854] xgate_top.u_xgate_top_sva.a_rst_xgvbr:precondition1                                              unprocessed     ?          1 -     0.000 s      
+[855] xgate_top.u_xgate_top_sva.a_rst_xgswt                                                            proven          ADcustom14  Infinite  0.000 s   
+[856] xgate_top.u_xgate_top_sva.a_rst_xgswt:witness1                                                   unprocessed     ?          1 -     0.000 s      
+[857] xgate_top.u_xgate_top_sva.a_rst_xgswt:precondition1                                              unprocessed     ?          1 -     0.000 s      
+[858] xgate_top.u_xgate_top_sva.a_rst_bypass                                                           proven          ADcustom14  Infinite  0.000 s   
+[859] xgate_top.u_xgate_top_sva.a_rst_bypass:witness1                                                  unprocessed     ?          1 -     0.000 s      
+[860] xgate_top.u_xgate_top_sva.a_rst_bypass:precondition1                                             unprocessed     ?          1 -     0.000 s      
+[861] xgate_top.u_xgate_top_sva.a_rst_clr                                                              proven          ADcustom14  Infinite  0.000 s   
+[862] xgate_top.u_xgate_top_sva.a_rst_clr:witness1                                                     unprocessed     ?          1 -     0.000 s      
+[863] xgate_top.u_xgate_top_sva.a_rst_clr:precondition1                                                unprocessed     ?          1 -     0.000 s      
+[864] xgate_top.u_xgate_top_sva.a_rst_bus                                                              proven          ADcustom14  Infinite  0.000 s   
+[865] xgate_top.u_xgate_top_sva.a_rst_bus:witness1                                                     unprocessed     ?          1 -     0.000 s      
+[866] xgate_top.u_xgate_top_sva.a_rst_bus:precondition1                                                unprocessed     ?          1 -     0.000 s      
+[867] xgate_top.u_xgate_top_sva.a_srst_mctl                                                            proven          ADcustom14  Infinite  0.000 s   
+[868] xgate_top.u_xgate_top_sva.a_srst_mctl:witness1                                                   unprocessed     ?          1 -     0.000 s      
+[869] xgate_top.u_xgate_top_sva.a_srst_mctl:precondition1                                              unprocessed     ?          1 -     0.000 s      
+[870] xgate_top.u_xgate_top_sva.a_srst_xgvbr                                                           proven          ADcustom14  Infinite  0.000 s   
+[871] xgate_top.u_xgate_top_sva.a_srst_xgvbr:witness1                                                  unprocessed     ?          1 -     0.000 s      
+[872] xgate_top.u_xgate_top_sva.a_srst_xgvbr:precondition1                                             unprocessed     ?          1 -     0.000 s      
+[873] xgate_top.u_xgate_top_sva.a_srst_xgswt                                                           proven          ADcustom14  Infinite  0.000 s   
+[874] xgate_top.u_xgate_top_sva.a_srst_xgswt:witness1                                                  unprocessed     ?          1 -     0.000 s      
+[875] xgate_top.u_xgate_top_sva.a_srst_xgswt:precondition1                                             unprocessed     ?          1 -     0.000 s      
+[876] xgate_top.u_xgate_top_sva.a_srst_bypass                                                          proven          ADcustom14  Infinite  0.000 s   
+[877] xgate_top.u_xgate_top_sva.a_srst_bypass:witness1                                                 unprocessed     ?          1 -     0.000 s      
+[878] xgate_top.u_xgate_top_sva.a_srst_bypass:precondition1                                            unprocessed     ?          1 -     0.000 s      
+[879] xgate_top.u_xgate_top_sva.a_srst_clr                                                             proven          ADcustom14  Infinite  0.000 s   
+[880] xgate_top.u_xgate_top_sva.a_srst_clr:witness1                                                    unprocessed     ?          1 -     0.000 s      
+[881] xgate_top.u_xgate_top_sva.a_srst_clr:precondition1                                               unprocessed     ?          1 -     0.000 s      
+[882] xgate_top.u_xgate_top_sva.a_srst_bus                                                             proven          ADcustom14  Infinite  0.000 s   
+[883] xgate_top.u_xgate_top_sva.a_srst_bus:witness1                                                    unprocessed     ?          1 -     0.000 s      
+[884] xgate_top.u_xgate_top_sva.a_srst_bus:precondition1                                               unprocessed     ?          1 -     0.000 s      
+[885] xgate_top.u_xgate_top_sva.g_wait_state.a_wb_response                                             proven          ADcustom14  Infinite  0.000 s   
+[886] xgate_top.u_xgate_top_sva.g_wait_state.a_wb_response:witness1                                    unprocessed     ?          1 -     0.000 s      
+[887] xgate_top.u_xgate_top_sva.g_wait_state.a_wb_response:precondition1                               unprocessed     ?          1 -     0.000 s      
+[888] xgate_top.u_xgate_top_sva.g_wait_state.a_wb_ack_cause                                            proven          ADcustom14  Infinite  0.000 s   
+[889] xgate_top.u_xgate_top_sva.g_wait_state.a_wb_ack_cause:witness1                                   unprocessed     ?          1 -     0.000 s      
+[890] xgate_top.u_xgate_top_sva.g_wait_state.a_wb_ack_cause:precondition1                              unprocessed     ?          1 -     0.000 s      
+[891] xgate_top.u_xgate_top_sva.g_wait_state.a_wb_err_cause                                            proven          ADcustom14  Infinite  0.000 s   
+[892] xgate_top.u_xgate_top_sva.g_wait_state.a_wb_err_cause:witness1                                   unprocessed     ?          1 -     0.000 s      
+[893] xgate_top.u_xgate_top_sva.g_wait_state.a_wb_err_cause:precondition1                              unprocessed     ?          1 -     0.000 s      
+[894] xgate_top.u_xgate_top_sva.g_wait_state.a_wb_no_b2b                                               proven          ADcustom14  Infinite  0.000 s   
+[895] xgate_top.u_xgate_top_sva.g_wait_state.a_wb_no_b2b:witness1                                      unprocessed     ?          1 -     0.000 s      
+[896] xgate_top.u_xgate_top_sva.g_wait_state.a_wb_no_b2b:precondition1                                 unprocessed     ?          1 -     0.000 s      
+[897] xgate_top.u_xgate_top_sva.g_wait_state.a_wb_ack_err_excl                                         proven          ADcustom14  Infinite  0.000 s   
+[898] xgate_top.u_xgate_top_sva.g_wait_state.a_wb_ack_err_excl:witness1                                unprocessed     ?          1 -     0.000 s      
+[899] xgate_top.u_xgate_top_sva.g_wait_state.a_wb_ack_needs_sel                                        proven          PRE    Infinite    0.000 s      
+[900] xgate_top.u_xgate_top_sva.g_wait_state.a_wb_ack_needs_sel:witness1                               unprocessed     ?          1 -     0.000 s      
+[901] xgate_top.u_xgate_top_sva.g_wait_state.a_wb_ack_needs_sel:precondition1                          unprocessed     ?          1 -     0.000 s      
+[902] xgate_top.u_xgate_top_sva.a_rd_idle                                                              proven          ADcustom14  Infinite  0.000 s   
+[903] xgate_top.u_xgate_top_sva.a_rd_idle:witness1                                                     unprocessed     ?          1 -     0.000 s      
+[904] xgate_top.u_xgate_top_sva.a_rd_idle:precondition1                                                unprocessed     ?          1 -     0.000 s      
+[905] xgate_top.u_xgate_top_sva.a_rd_xgmctl                                                            proven          ADcustom14  Infinite  0.000 s   
+[906] xgate_top.u_xgate_top_sva.a_rd_xgmctl:witness1                                                   unprocessed     ?          1 -     0.000 s      
+[907] xgate_top.u_xgate_top_sva.a_rd_xgmctl:precondition1                                              unprocessed     ?          1 -     0.000 s      
+[908] xgate_top.u_xgate_top_sva.a_rd_xgchid                                                            proven          ADcustom14  Infinite  0.000 s   
+[909] xgate_top.u_xgate_top_sva.a_rd_xgchid:witness1                                                   unprocessed     ?          1 -     0.000 s      
+[910] xgate_top.u_xgate_top_sva.a_rd_xgchid:precondition1                                              unprocessed     ?          1 -     0.000 s      
+[911] xgate_top.u_xgate_top_sva.a_rd_xgvbr                                                             proven          ADcustom14  Infinite  0.000 s   
+[912] xgate_top.u_xgate_top_sva.a_rd_xgvbr:witness1                                                    unprocessed     ?          1 -     0.000 s      
+[913] xgate_top.u_xgate_top_sva.a_rd_xgvbr:precondition1                                               unprocessed     ?          1 -     0.000 s      
+[914] xgate_top.u_xgate_top_sva.a_rd_xgswt                                                             proven          ADcustom14  Infinite  0.000 s   
+[915] xgate_top.u_xgate_top_sva.a_rd_xgswt:witness1                                                    unprocessed     ?          1 -     0.000 s      
+[916] xgate_top.u_xgate_top_sva.a_rd_xgswt:precondition1                                               unprocessed     ?          1 -     0.000 s      
+[917] xgate_top.u_xgate_top_sva.a_rd_xgsem                                                             proven          ADcustom14  Infinite  0.000 s   
+[918] xgate_top.u_xgate_top_sva.a_rd_xgsem:witness1                                                    unprocessed     ?          1 -     0.000 s      
+[919] xgate_top.u_xgate_top_sva.a_rd_xgsem:precondition1                                               unprocessed     ?          1 -     0.000 s      
+[920] xgate_top.u_xgate_top_sva.a_rd_xgccr                                                             proven          ADcustom14  Infinite  0.000 s   
+[921] xgate_top.u_xgate_top_sva.a_rd_xgccr:witness1                                                    unprocessed     ?          1 -     0.000 s      
+[922] xgate_top.u_xgate_top_sva.a_rd_xgccr:precondition1                                               unprocessed     ?          1 -     0.000 s      
+[923] xgate_top.u_xgate_top_sva.a_rd_xgpc                                                              proven          ADcustom14  Infinite  0.000 s   
+[924] xgate_top.u_xgate_top_sva.a_rd_xgpc:witness1                                                     unprocessed     ?          1 -     0.000 s      
+[925] xgate_top.u_xgate_top_sva.a_rd_xgpc:precondition1                                                unprocessed     ?          1 -     0.000 s      
+[926] xgate_top.u_xgate_top_sva.a_rd_reserved                                                          proven          ADcustom14  Infinite  0.000 s   
+[927] xgate_top.u_xgate_top_sva.a_rd_reserved:witness1                                                 unprocessed     ?          1 -     0.000 s      
+[928] xgate_top.u_xgate_top_sva.a_rd_reserved:precondition1                                            unprocessed     ?          1 -     0.000 s      
+[929] xgate_top.u_xgate_top_sva.a_rd_unmapped                                                          proven          ADcustom14  Infinite  0.000 s   
+[930] xgate_top.u_xgate_top_sva.a_rd_unmapped:witness1                                                 unprocessed     ?          1 -     0.000 s      
+[931] xgate_top.u_xgate_top_sva.a_rd_unmapped:precondition1                                            unprocessed     ?          1 -     0.000 s      
+[932] xgate_top.u_xgate_top_sva.g_rd_xgr[1].a_rd_xgr                                                   proven          ADcustom14  Infinite  0.000 s   
+[933] xgate_top.u_xgate_top_sva.g_rd_xgr[1].a_rd_xgr:witness1                                          unprocessed     ?          1 -     0.000 s      
+[934] xgate_top.u_xgate_top_sva.g_rd_xgr[1].a_rd_xgr:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[935] xgate_top.u_xgate_top_sva.g_rd_xgr[2].a_rd_xgr                                                   proven          ADcustom14  Infinite  0.000 s   
+[936] xgate_top.u_xgate_top_sva.g_rd_xgr[2].a_rd_xgr:witness1                                          unprocessed     ?          1 -     0.000 s      
+[937] xgate_top.u_xgate_top_sva.g_rd_xgr[2].a_rd_xgr:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[938] xgate_top.u_xgate_top_sva.g_rd_xgr[3].a_rd_xgr                                                   proven          ADcustom14  Infinite  0.000 s   
+[939] xgate_top.u_xgate_top_sva.g_rd_xgr[3].a_rd_xgr:witness1                                          unprocessed     ?          1 -     0.000 s      
+[940] xgate_top.u_xgate_top_sva.g_rd_xgr[3].a_rd_xgr:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[941] xgate_top.u_xgate_top_sva.g_rd_xgr[4].a_rd_xgr                                                   proven          ADcustom14  Infinite  0.000 s   
+[942] xgate_top.u_xgate_top_sva.g_rd_xgr[4].a_rd_xgr:witness1                                          unprocessed     ?          1 -     0.000 s      
+[943] xgate_top.u_xgate_top_sva.g_rd_xgr[4].a_rd_xgr:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[944] xgate_top.u_xgate_top_sva.g_rd_xgr[5].a_rd_xgr                                                   proven          ADcustom14  Infinite  0.000 s   
+[945] xgate_top.u_xgate_top_sva.g_rd_xgr[5].a_rd_xgr:witness1                                          unprocessed     ?          1 -     0.000 s      
+[946] xgate_top.u_xgate_top_sva.g_rd_xgr[5].a_rd_xgr:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[947] xgate_top.u_xgate_top_sva.g_rd_xgr[6].a_rd_xgr                                                   proven          ADcustom14  Infinite  0.000 s   
+[948] xgate_top.u_xgate_top_sva.g_rd_xgr[6].a_rd_xgr:witness1                                          unprocessed     ?          1 -     0.000 s      
+[949] xgate_top.u_xgate_top_sva.g_rd_xgr[6].a_rd_xgr:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[950] xgate_top.u_xgate_top_sva.g_rd_xgr[7].a_rd_xgr                                                   proven          ADcustom14  Infinite  0.000 s   
+[951] xgate_top.u_xgate_top_sva.g_rd_xgr[7].a_rd_xgr:witness1                                          unprocessed     ?          1 -     0.000 s      
+[952] xgate_top.u_xgate_top_sva.g_rd_xgr[7].a_rd_xgr:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[953] xgate_top.u_xgate_top_sva.g_bank[0].a_rd_xgif                                                    proven          ADcustom14  Infinite  0.000 s   
+[954] xgate_top.u_xgate_top_sva.g_bank[0].a_rd_xgif:witness1                                           unprocessed     ?          1 -     0.000 s      
+[955] xgate_top.u_xgate_top_sva.g_bank[0].a_rd_xgif:precondition1                                      unprocessed     ?          1 -     0.000 s      
+[956] xgate_top.u_xgate_top_sva.g_bank[1].a_rd_xgif                                                    proven          ADcustom14  Infinite  0.000 s   
+[957] xgate_top.u_xgate_top_sva.g_bank[1].a_rd_xgif:witness1                                           unprocessed     ?          1 -     0.000 s      
+[958] xgate_top.u_xgate_top_sva.g_bank[1].a_rd_xgif:precondition1                                      unprocessed     ?          1 -     0.000 s      
+[959] xgate_top.u_xgate_top_sva.g_bank[2].a_rd_xgif                                                    proven          ADcustom14  Infinite  0.000 s   
+[960] xgate_top.u_xgate_top_sva.g_bank[2].a_rd_xgif:witness1                                           unprocessed     ?          1 -     0.000 s      
+[961] xgate_top.u_xgate_top_sva.g_bank[2].a_rd_xgif:precondition1                                      unprocessed     ?          1 -     0.000 s      
+[962] xgate_top.u_xgate_top_sva.g_bank[3].a_rd_xgif                                                    proven          ADcustom14  Infinite  0.000 s   
+[963] xgate_top.u_xgate_top_sva.g_bank[3].a_rd_xgif:witness1                                           unprocessed     ?          1 -     0.000 s      
+[964] xgate_top.u_xgate_top_sva.g_bank[3].a_rd_xgif:precondition1                                      unprocessed     ?          1 -     0.000 s      
+[965] xgate_top.u_xgate_top_sva.g_bank[4].a_rd_xgif                                                    proven          ADcustom14  Infinite  0.000 s   
+[966] xgate_top.u_xgate_top_sva.g_bank[4].a_rd_xgif:witness1                                           unprocessed     ?          1 -     0.000 s      
+[967] xgate_top.u_xgate_top_sva.g_bank[4].a_rd_xgif:precondition1                                      unprocessed     ?          1 -     0.000 s      
+[968] xgate_top.u_xgate_top_sva.g_bank[5].a_rd_xgif                                                    proven          ADcustom14  Infinite  0.000 s   
+[969] xgate_top.u_xgate_top_sva.g_bank[5].a_rd_xgif:witness1                                           unprocessed     ?          1 -     0.000 s      
+[970] xgate_top.u_xgate_top_sva.g_bank[5].a_rd_xgif:precondition1                                      unprocessed     ?          1 -     0.000 s      
+[971] xgate_top.u_xgate_top_sva.g_bank[6].a_rd_xgif                                                    proven          ADcustom14  Infinite  0.000 s   
+[972] xgate_top.u_xgate_top_sva.g_bank[6].a_rd_xgif:witness1                                           unprocessed     ?          1 -     0.000 s      
+[973] xgate_top.u_xgate_top_sva.g_bank[6].a_rd_xgif:precondition1                                      unprocessed     ?          1 -     0.000 s      
+[974] xgate_top.u_xgate_top_sva.g_bank[7].a_rd_xgif                                                    proven          ADcustom14  Infinite  0.000 s   
+[975] xgate_top.u_xgate_top_sva.g_bank[7].a_rd_xgif:witness1                                           unprocessed     ?          1 -     0.000 s      
+[976] xgate_top.u_xgate_top_sva.g_bank[7].a_rd_xgif:precondition1                                      unprocessed     ?          1 -     0.000 s      
+[977] xgate_top.u_xgate_top_sva.g_bank[0].a_rd_irqbp                                                   proven          ADcustom14  Infinite  0.000 s   
+[978] xgate_top.u_xgate_top_sva.g_bank[0].a_rd_irqbp:witness1                                          unprocessed     ?          1 -     0.000 s      
+[979] xgate_top.u_xgate_top_sva.g_bank[0].a_rd_irqbp:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[980] xgate_top.u_xgate_top_sva.g_bank[1].a_rd_irqbp                                                   proven          ADcustom14  Infinite  0.000 s   
+[981] xgate_top.u_xgate_top_sva.g_bank[1].a_rd_irqbp:witness1                                          unprocessed     ?          1 -     0.000 s      
+[982] xgate_top.u_xgate_top_sva.g_bank[1].a_rd_irqbp:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[983] xgate_top.u_xgate_top_sva.g_bank[2].a_rd_irqbp                                                   proven          ADcustom14  Infinite  0.000 s   
+[984] xgate_top.u_xgate_top_sva.g_bank[2].a_rd_irqbp:witness1                                          unprocessed     ?          1 -     0.000 s      
+[985] xgate_top.u_xgate_top_sva.g_bank[2].a_rd_irqbp:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[986] xgate_top.u_xgate_top_sva.g_bank[3].a_rd_irqbp                                                   proven          ADcustom14  Infinite  0.000 s   
+[987] xgate_top.u_xgate_top_sva.g_bank[3].a_rd_irqbp:witness1                                          unprocessed     ?          1 -     0.000 s      
+[988] xgate_top.u_xgate_top_sva.g_bank[3].a_rd_irqbp:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[989] xgate_top.u_xgate_top_sva.g_bank[4].a_rd_irqbp                                                   proven          ADcustom14  Infinite  0.000 s   
+[990] xgate_top.u_xgate_top_sva.g_bank[4].a_rd_irqbp:witness1                                          unprocessed     ?          1 -     0.000 s      
+[991] xgate_top.u_xgate_top_sva.g_bank[4].a_rd_irqbp:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[992] xgate_top.u_xgate_top_sva.g_bank[5].a_rd_irqbp                                                   proven          ADcustom14  Infinite  0.000 s   
+[993] xgate_top.u_xgate_top_sva.g_bank[5].a_rd_irqbp:witness1                                          unprocessed     ?          1 -     0.000 s      
+[994] xgate_top.u_xgate_top_sva.g_bank[5].a_rd_irqbp:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[995] xgate_top.u_xgate_top_sva.g_bank[6].a_rd_irqbp                                                   proven          ADcustom14  Infinite  0.000 s   
+[996] xgate_top.u_xgate_top_sva.g_bank[6].a_rd_irqbp:witness1                                          unprocessed     ?          1 -     0.000 s      
+[997] xgate_top.u_xgate_top_sva.g_bank[6].a_rd_irqbp:precondition1                                     unprocessed     ?          1 -     0.000 s      
+[998] xgate_top.u_xgate_top_sva.g_bank[7].a_rd_irqbp                                                   proven          ADcustom14  Infinite  0.000 s   
+[999] xgate_top.u_xgate_top_sva.g_bank[7].a_rd_irqbp:witness1                                          unprocessed     ?          1 -     0.000 s      
+[1000] xgate_top.u_xgate_top_sva.g_bank[7].a_rd_irqbp:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[1001] xgate_top.u_xgate_top_sva.g_bank[0].a_xgif_clr_set                                              proven          ADcustom14  Infinite  0.000 s   
+[1002] xgate_top.u_xgate_top_sva.g_bank[0].a_xgif_clr_set:witness1                                     unprocessed     ?          1 -     0.000 s      
+[1003] xgate_top.u_xgate_top_sva.g_bank[0].a_xgif_clr_set:precondition1                                unprocessed     ?          1 -     0.000 s      
+[1004] xgate_top.u_xgate_top_sva.g_bank[1].a_xgif_clr_set                                              proven          ADcustom14  Infinite  0.000 s   
+[1005] xgate_top.u_xgate_top_sva.g_bank[1].a_xgif_clr_set:witness1                                     unprocessed     ?          1 -     0.000 s      
+[1006] xgate_top.u_xgate_top_sva.g_bank[1].a_xgif_clr_set:precondition1                                unprocessed     ?          1 -     0.000 s      
+[1007] xgate_top.u_xgate_top_sva.g_bank[2].a_xgif_clr_set                                              proven          ADcustom14  Infinite  0.000 s   
+[1008] xgate_top.u_xgate_top_sva.g_bank[2].a_xgif_clr_set:witness1                                     unprocessed     ?          1 -     0.000 s      
+[1009] xgate_top.u_xgate_top_sva.g_bank[2].a_xgif_clr_set:precondition1                                unprocessed     ?          1 -     0.000 s      
+[1010] xgate_top.u_xgate_top_sva.g_bank[3].a_xgif_clr_set                                              proven          ADcustom14  Infinite  0.000 s   
+[1011] xgate_top.u_xgate_top_sva.g_bank[3].a_xgif_clr_set:witness1                                     unprocessed     ?          1 -     0.000 s      
+[1012] xgate_top.u_xgate_top_sva.g_bank[3].a_xgif_clr_set:precondition1                                unprocessed     ?          1 -     0.000 s      
+[1013] xgate_top.u_xgate_top_sva.g_bank[4].a_xgif_clr_set                                              proven          ADcustom14  Infinite  0.000 s   
+[1014] xgate_top.u_xgate_top_sva.g_bank[4].a_xgif_clr_set:witness1                                     unprocessed     ?          1 -     0.000 s      
+[1015] xgate_top.u_xgate_top_sva.g_bank[4].a_xgif_clr_set:precondition1                                unprocessed     ?          1 -     0.000 s      
+[1016] xgate_top.u_xgate_top_sva.g_bank[5].a_xgif_clr_set                                              proven          ADcustom14  Infinite  0.000 s   
+[1017] xgate_top.u_xgate_top_sva.g_bank[5].a_xgif_clr_set:witness1                                     unprocessed     ?          1 -     0.000 s      
+[1018] xgate_top.u_xgate_top_sva.g_bank[5].a_xgif_clr_set:precondition1                                unprocessed     ?          1 -     0.000 s      
+[1019] xgate_top.u_xgate_top_sva.g_bank[6].a_xgif_clr_set                                              proven          ADcustom14  Infinite  0.000 s   
+[1020] xgate_top.u_xgate_top_sva.g_bank[6].a_xgif_clr_set:witness1                                     unprocessed     ?          1 -     0.000 s      
+[1021] xgate_top.u_xgate_top_sva.g_bank[6].a_xgif_clr_set:precondition1                                unprocessed     ?          1 -     0.000 s      
+[1022] xgate_top.u_xgate_top_sva.g_bank[7].a_xgif_clr_set                                              proven          ADcustom14  Infinite  0.000 s   
+[1023] xgate_top.u_xgate_top_sva.g_bank[7].a_xgif_clr_set:witness1                                     unprocessed     ?          1 -     0.000 s      
+[1024] xgate_top.u_xgate_top_sva.g_bank[7].a_xgif_clr_set:precondition1                                unprocessed     ?          1 -     0.000 s      
+[1025] xgate_top.u_xgate_top_sva.g_bank[0].a_xgif_clr_cause                                            proven          ADcustom14  Infinite  0.000 s   
+[1026] xgate_top.u_xgate_top_sva.g_bank[0].a_xgif_clr_cause:witness1                                   unprocessed     ?          1 -     0.000 s      
+[1027] xgate_top.u_xgate_top_sva.g_bank[0].a_xgif_clr_cause:precondition1                              unprocessed     ?          1 -     0.000 s      
+[1028] xgate_top.u_xgate_top_sva.g_bank[1].a_xgif_clr_cause                                            proven          ADcustom14  Infinite  0.000 s   
+[1029] xgate_top.u_xgate_top_sva.g_bank[1].a_xgif_clr_cause:witness1                                   unprocessed     ?          1 -     0.000 s      
+[1030] xgate_top.u_xgate_top_sva.g_bank[1].a_xgif_clr_cause:precondition1                              unprocessed     ?          1 -     0.000 s      
+[1031] xgate_top.u_xgate_top_sva.g_bank[2].a_xgif_clr_cause                                            proven          ADcustom14  Infinite  0.000 s   
+[1032] xgate_top.u_xgate_top_sva.g_bank[2].a_xgif_clr_cause:witness1                                   unprocessed     ?          1 -     0.000 s      
+[1033] xgate_top.u_xgate_top_sva.g_bank[2].a_xgif_clr_cause:precondition1                              unprocessed     ?          1 -     0.000 s      
+[1034] xgate_top.u_xgate_top_sva.g_bank[3].a_xgif_clr_cause                                            proven          ADcustom14  Infinite  0.000 s   
+[1035] xgate_top.u_xgate_top_sva.g_bank[3].a_xgif_clr_cause:witness1                                   unprocessed     ?          1 -     0.000 s      
+[1036] xgate_top.u_xgate_top_sva.g_bank[3].a_xgif_clr_cause:precondition1                              unprocessed     ?          1 -     0.000 s      
+[1037] xgate_top.u_xgate_top_sva.g_bank[4].a_xgif_clr_cause                                            proven          ADcustom14  Infinite  0.000 s   
+[1038] xgate_top.u_xgate_top_sva.g_bank[4].a_xgif_clr_cause:witness1                                   unprocessed     ?          1 -     0.000 s      
+[1039] xgate_top.u_xgate_top_sva.g_bank[4].a_xgif_clr_cause:precondition1                              unprocessed     ?          1 -     0.000 s      
+[1040] xgate_top.u_xgate_top_sva.g_bank[5].a_xgif_clr_cause                                            proven          ADcustom14  Infinite  0.000 s   
+[1041] xgate_top.u_xgate_top_sva.g_bank[5].a_xgif_clr_cause:witness1                                   unprocessed     ?          1 -     0.000 s      
+[1042] xgate_top.u_xgate_top_sva.g_bank[5].a_xgif_clr_cause:precondition1                              unprocessed     ?          1 -     0.000 s      
+[1043] xgate_top.u_xgate_top_sva.g_bank[6].a_xgif_clr_cause                                            proven          ADcustom14  Infinite  0.000 s   
+[1044] xgate_top.u_xgate_top_sva.g_bank[6].a_xgif_clr_cause:witness1                                   unprocessed     ?          1 -     0.000 s      
+[1045] xgate_top.u_xgate_top_sva.g_bank[6].a_xgif_clr_cause:precondition1                              unprocessed     ?          1 -     0.000 s      
+[1046] xgate_top.u_xgate_top_sva.g_bank[7].a_xgif_clr_cause                                            proven          ADcustom14  Infinite  0.000 s   
+[1047] xgate_top.u_xgate_top_sva.g_bank[7].a_xgif_clr_cause:witness1                                   unprocessed     ?          1 -     0.000 s      
+[1048] xgate_top.u_xgate_top_sva.g_bank[7].a_xgif_clr_cause:precondition1                              unprocessed     ?          1 -     0.000 s      
+[1049] xgate_top.u_xgate_top_sva.g_bank[0].a_bp_wr_lo                                                  proven          ADcustom14  Infinite  0.000 s   
+[1050] xgate_top.u_xgate_top_sva.g_bank[0].a_bp_wr_lo:witness1                                         unprocessed     ?          1 -     0.000 s      
+[1051] xgate_top.u_xgate_top_sva.g_bank[0].a_bp_wr_lo:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[1052] xgate_top.u_xgate_top_sva.g_bank[1].a_bp_wr_lo                                                  proven          ADcustom14  Infinite  0.000 s   
+[1053] xgate_top.u_xgate_top_sva.g_bank[1].a_bp_wr_lo:witness1                                         unprocessed     ?          1 -     0.000 s      
+[1054] xgate_top.u_xgate_top_sva.g_bank[1].a_bp_wr_lo:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[1055] xgate_top.u_xgate_top_sva.g_bank[2].a_bp_wr_lo                                                  proven          ADcustom14  Infinite  0.000 s   
+[1056] xgate_top.u_xgate_top_sva.g_bank[2].a_bp_wr_lo:witness1                                         unprocessed     ?          1 -     0.000 s      
+[1057] xgate_top.u_xgate_top_sva.g_bank[2].a_bp_wr_lo:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[1058] xgate_top.u_xgate_top_sva.g_bank[3].a_bp_wr_lo                                                  proven          ADcustom14  Infinite  0.000 s   
+[1059] xgate_top.u_xgate_top_sva.g_bank[3].a_bp_wr_lo:witness1                                         unprocessed     ?          1 -     0.000 s      
+[1060] xgate_top.u_xgate_top_sva.g_bank[3].a_bp_wr_lo:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[1061] xgate_top.u_xgate_top_sva.g_bank[4].a_bp_wr_lo                                                  proven          ADcustom14  Infinite  0.000 s   
+[1062] xgate_top.u_xgate_top_sva.g_bank[4].a_bp_wr_lo:witness1                                         unprocessed     ?          1 -     0.000 s      
+[1063] xgate_top.u_xgate_top_sva.g_bank[4].a_bp_wr_lo:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[1064] xgate_top.u_xgate_top_sva.g_bank[5].a_bp_wr_lo                                                  proven          ADcustom14  Infinite  0.000 s   
+[1065] xgate_top.u_xgate_top_sva.g_bank[5].a_bp_wr_lo:witness1                                         unprocessed     ?          1 -     0.000 s      
+[1066] xgate_top.u_xgate_top_sva.g_bank[5].a_bp_wr_lo:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[1067] xgate_top.u_xgate_top_sva.g_bank[6].a_bp_wr_lo                                                  proven          ADcustom14  Infinite  0.000 s   
+[1068] xgate_top.u_xgate_top_sva.g_bank[6].a_bp_wr_lo:witness1                                         unprocessed     ?          1 -     0.000 s      
+[1069] xgate_top.u_xgate_top_sva.g_bank[6].a_bp_wr_lo:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[1070] xgate_top.u_xgate_top_sva.g_bank[7].a_bp_wr_lo                                                  proven          ADcustom14  Infinite  0.000 s   
+[1071] xgate_top.u_xgate_top_sva.g_bank[7].a_bp_wr_lo:witness1                                         unprocessed     ?          1 -     0.000 s      
+[1072] xgate_top.u_xgate_top_sva.g_bank[7].a_bp_wr_lo:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[1073] xgate_top.u_xgate_top_sva.g_bank[0].a_bp_wr_hi                                                  proven          ADcustom14  Infinite  0.000 s   
+[1074] xgate_top.u_xgate_top_sva.g_bank[0].a_bp_wr_hi:witness1                                         unprocessed     ?          1 -     0.000 s      
+[1075] xgate_top.u_xgate_top_sva.g_bank[0].a_bp_wr_hi:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[1076] xgate_top.u_xgate_top_sva.g_bank[1].a_bp_wr_hi                                                  proven          ADcustom14  Infinite  0.000 s   
+[1077] xgate_top.u_xgate_top_sva.g_bank[1].a_bp_wr_hi:witness1                                         unprocessed     ?          1 -     0.000 s      
+[1078] xgate_top.u_xgate_top_sva.g_bank[1].a_bp_wr_hi:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[1079] xgate_top.u_xgate_top_sva.g_bank[2].a_bp_wr_hi                                                  proven          ADcustom14  Infinite  0.000 s   
+[1080] xgate_top.u_xgate_top_sva.g_bank[2].a_bp_wr_hi:witness1                                         unprocessed     ?          1 -     0.000 s      
+[1081] xgate_top.u_xgate_top_sva.g_bank[2].a_bp_wr_hi:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[1082] xgate_top.u_xgate_top_sva.g_bank[3].a_bp_wr_hi                                                  proven          ADcustom14  Infinite  0.000 s   
+[1083] xgate_top.u_xgate_top_sva.g_bank[3].a_bp_wr_hi:witness1                                         unprocessed     ?          1 -     0.000 s      
+[1084] xgate_top.u_xgate_top_sva.g_bank[3].a_bp_wr_hi:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[1085] xgate_top.u_xgate_top_sva.g_bank[4].a_bp_wr_hi                                                  proven          ADcustom14  Infinite  0.000 s   
+[1086] xgate_top.u_xgate_top_sva.g_bank[4].a_bp_wr_hi:witness1                                         unprocessed     ?          1 -     0.000 s      
+[1087] xgate_top.u_xgate_top_sva.g_bank[4].a_bp_wr_hi:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[1088] xgate_top.u_xgate_top_sva.g_bank[5].a_bp_wr_hi                                                  proven          ADcustom14  Infinite  0.000 s   
+[1089] xgate_top.u_xgate_top_sva.g_bank[5].a_bp_wr_hi:witness1                                         unprocessed     ?          1 -     0.000 s      
+[1090] xgate_top.u_xgate_top_sva.g_bank[5].a_bp_wr_hi:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[1091] xgate_top.u_xgate_top_sva.g_bank[6].a_bp_wr_hi                                                  proven          ADcustom14  Infinite  0.000 s   
+[1092] xgate_top.u_xgate_top_sva.g_bank[6].a_bp_wr_hi:witness1                                         unprocessed     ?          1 -     0.000 s      
+[1093] xgate_top.u_xgate_top_sva.g_bank[6].a_bp_wr_hi:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[1094] xgate_top.u_xgate_top_sva.g_bank[7].a_bp_wr_hi                                                  proven          ADcustom14  Infinite  0.000 s   
+[1095] xgate_top.u_xgate_top_sva.g_bank[7].a_bp_wr_hi:witness1                                         unprocessed     ?          1 -     0.000 s      
+[1096] xgate_top.u_xgate_top_sva.g_bank[7].a_bp_wr_hi:precondition1                                    unprocessed     ?          1 -     0.000 s      
+[1097] xgate_top.u_xgate_top_sva.g_bank[0].a_bp_hold_lo                                                proven          ADcustom14  Infinite  0.000 s   
+[1098] xgate_top.u_xgate_top_sva.g_bank[0].a_bp_hold_lo:witness1                                       unprocessed     ?          1 -     0.000 s      
+[1099] xgate_top.u_xgate_top_sva.g_bank[0].a_bp_hold_lo:precondition1                                  unprocessed     ?          1 -     0.000 s      
+[1100] xgate_top.u_xgate_top_sva.g_bank[1].a_bp_hold_lo                                                proven          ADcustom14  Infinite  0.000 s   
+[1101] xgate_top.u_xgate_top_sva.g_bank[1].a_bp_hold_lo:witness1                                       unprocessed     ?          1 -     0.000 s      
+[1102] xgate_top.u_xgate_top_sva.g_bank[1].a_bp_hold_lo:precondition1                                  unprocessed     ?          1 -     0.000 s      
+[1103] xgate_top.u_xgate_top_sva.g_bank[2].a_bp_hold_lo                                                proven          ADcustom14  Infinite  0.000 s   
+[1104] xgate_top.u_xgate_top_sva.g_bank[2].a_bp_hold_lo:witness1                                       unprocessed     ?          1 -     0.000 s      
+[1105] xgate_top.u_xgate_top_sva.g_bank[2].a_bp_hold_lo:precondition1                                  unprocessed     ?          1 -     0.000 s      
+[1106] xgate_top.u_xgate_top_sva.g_bank[3].a_bp_hold_lo                                                proven          ADcustom14  Infinite  0.000 s   
+[1107] xgate_top.u_xgate_top_sva.g_bank[3].a_bp_hold_lo:witness1                                       unprocessed     ?          1 -     0.000 s      
+[1108] xgate_top.u_xgate_top_sva.g_bank[3].a_bp_hold_lo:precondition1                                  unprocessed     ?          1 -     0.000 s      
+[1109] xgate_top.u_xgate_top_sva.g_bank[4].a_bp_hold_lo                                                proven          ADcustom14  Infinite  0.000 s   
+[1110] xgate_top.u_xgate_top_sva.g_bank[4].a_bp_hold_lo:witness1                                       unprocessed     ?          1 -     0.000 s      
+[1111] xgate_top.u_xgate_top_sva.g_bank[4].a_bp_hold_lo:precondition1                                  unprocessed     ?          1 -     0.000 s      
+[1112] xgate_top.u_xgate_top_sva.g_bank[5].a_bp_hold_lo                                                proven          ADcustom14  Infinite  0.000 s   
+[1113] xgate_top.u_xgate_top_sva.g_bank[5].a_bp_hold_lo:witness1                                       unprocessed     ?          1 -     0.000 s      
+[1114] xgate_top.u_xgate_top_sva.g_bank[5].a_bp_hold_lo:precondition1                                  unprocessed     ?          1 -     0.000 s      
+[1115] xgate_top.u_xgate_top_sva.g_bank[6].a_bp_hold_lo                                                proven          ADcustom14  Infinite  0.000 s   
+[1116] xgate_top.u_xgate_top_sva.g_bank[6].a_bp_hold_lo:witness1                                       unprocessed     ?          1 -     0.000 s      
+[1117] xgate_top.u_xgate_top_sva.g_bank[6].a_bp_hold_lo:precondition1                                  unprocessed     ?          1 -     0.000 s      
+[1118] xgate_top.u_xgate_top_sva.g_bank[7].a_bp_hold_lo                                                proven          ADcustom14  Infinite  0.000 s   
+[1119] xgate_top.u_xgate_top_sva.g_bank[7].a_bp_hold_lo:witness1                                       unprocessed     ?          1 -     0.000 s      
+[1120] xgate_top.u_xgate_top_sva.g_bank[7].a_bp_hold_lo:precondition1                                  unprocessed     ?          1 -     0.000 s      
+[1121] xgate_top.u_xgate_top_sva.g_bank[0].a_bp_hold_hi                                                proven          ADcustom14  Infinite  0.000 s   
+[1122] xgate_top.u_xgate_top_sva.g_bank[0].a_bp_hold_hi:witness1                                       unprocessed     ?          1 -     0.000 s      
+[1123] xgate_top.u_xgate_top_sva.g_bank[0].a_bp_hold_hi:precondition1                                  unprocessed     ?          1 -     0.000 s      
+[1124] xgate_top.u_xgate_top_sva.g_bank[1].a_bp_hold_hi                                                proven          ADcustom14  Infinite  0.000 s   
+[1125] xgate_top.u_xgate_top_sva.g_bank[1].a_bp_hold_hi:witness1                                       unprocessed     ?          1 -     0.000 s      
+[1126] xgate_top.u_xgate_top_sva.g_bank[1].a_bp_hold_hi:precondition1                                  unprocessed     ?          1 -     0.000 s      
+[1127] xgate_top.u_xgate_top_sva.g_bank[2].a_bp_hold_hi                                                proven          ADcustom14  Infinite  0.000 s   
+[1128] xgate_top.u_xgate_top_sva.g_bank[2].a_bp_hold_hi:witness1                                       unprocessed     ?          1 -     0.000 s      
+[1129] xgate_top.u_xgate_top_sva.g_bank[2].a_bp_hold_hi:precondition1                                  unprocessed     ?          1 -     0.000 s      
+[1130] xgate_top.u_xgate_top_sva.g_bank[3].a_bp_hold_hi                                                proven          ADcustom14  Infinite  0.000 s   
+[1131] xgate_top.u_xgate_top_sva.g_bank[3].a_bp_hold_hi:witness1                                       unprocessed     ?          1 -     0.000 s      
+[1132] xgate_top.u_xgate_top_sva.g_bank[3].a_bp_hold_hi:precondition1                                  unprocessed     ?          1 -     0.000 s      
+[1133] xgate_top.u_xgate_top_sva.g_bank[4].a_bp_hold_hi                                                proven          ADcustom14  Infinite  0.000 s   
+[1134] xgate_top.u_xgate_top_sva.g_bank[4].a_bp_hold_hi:witness1                                       unprocessed     ?          1 -     0.000 s      
+[1135] xgate_top.u_xgate_top_sva.g_bank[4].a_bp_hold_hi:precondition1                                  unprocessed     ?          1 -     0.000 s      
+[1136] xgate_top.u_xgate_top_sva.g_bank[5].a_bp_hold_hi                                                proven          ADcustom14  Infinite  0.000 s   
+[1137] xgate_top.u_xgate_top_sva.g_bank[5].a_bp_hold_hi:witness1                                       unprocessed     ?          1 -     0.000 s      
+[1138] xgate_top.u_xgate_top_sva.g_bank[5].a_bp_hold_hi:precondition1                                  unprocessed     ?          1 -     0.000 s      
+[1139] xgate_top.u_xgate_top_sva.g_bank[6].a_bp_hold_hi                                                proven          ADcustom14  Infinite  0.000 s   
+[1140] xgate_top.u_xgate_top_sva.g_bank[6].a_bp_hold_hi:witness1                                       unprocessed     ?          1 -     0.000 s      
+[1141] xgate_top.u_xgate_top_sva.g_bank[6].a_bp_hold_hi:precondition1                                  unprocessed     ?          1 -     0.000 s      
+[1142] xgate_top.u_xgate_top_sva.g_bank[7].a_bp_hold_hi                                                proven          ADcustom14  Infinite  0.000 s   
+[1143] xgate_top.u_xgate_top_sva.g_bank[7].a_bp_hold_hi:witness1                                       unprocessed     ?          1 -     0.000 s      
+[1144] xgate_top.u_xgate_top_sva.g_bank[7].a_bp_hold_hi:precondition1                                  unprocessed     ?          1 -     0.000 s      
+[1145] xgate_top.u_xgate_top_sva.a_clr_onehot                                                          proven          ADcustom14  Infinite  0.000 s   
+[1146] xgate_top.u_xgate_top_sva.a_clr_onehot:witness1                                                 unprocessed     ?          1 -     0.000 s      
+[1147] xgate_top.u_xgate_top_sva.a_clr_data                                                            proven          ADcustom14  Infinite  0.000 s   
+[1148] xgate_top.u_xgate_top_sva.a_clr_data:witness1                                                   unprocessed     ?          1 -     0.000 s      
+[1149] xgate_top.u_xgate_top_sva.a_clr_data:precondition1                                              unprocessed     ?          1 -     0.000 s      
+[1150] xgate_top.u_xgate_top_sva.a_clr_data_zero                                                       proven          ADcustom14  Infinite  0.000 s   
+[1151] xgate_top.u_xgate_top_sva.a_clr_data_zero:witness1                                              unprocessed     ?          1 -     0.000 s      
+[1152] xgate_top.u_xgate_top_sva.a_clr_data_zero:precondition1                                         unprocessed     ?          1 -     0.000 s      
+[1153] xgate_top.u_xgate_top_sva.a_clr_pulse                                                           proven          ADcustom14  Infinite  0.000 s   
+[1154] xgate_top.u_xgate_top_sva.a_clr_pulse:witness1                                                  unprocessed     ?          1 -     0.000 s      
+[1155] xgate_top.u_xgate_top_sva.a_clr_pulse:precondition1                                             unprocessed     ?          1 -     0.000 s      
+[1156] xgate_top.u_xgate_top_sva.a_mctl_xge_wr                                                         proven          ADcustom14  Infinite  0.000 s   
+[1157] xgate_top.u_xgate_top_sva.a_mctl_xge_wr:witness1                                                unprocessed     ?          1 -     0.000 s      
+[1158] xgate_top.u_xgate_top_sva.a_mctl_xge_wr:precondition1                                           unprocessed     ?          1 -     0.000 s      
+[1159] xgate_top.u_xgate_top_sva.a_mctl_xgfrz_wr                                                       proven          ADcustom14  Infinite  0.000 s   
+[1160] xgate_top.u_xgate_top_sva.a_mctl_xgfrz_wr:witness1                                              unprocessed     ?          1 -     0.000 s      
+[1161] xgate_top.u_xgate_top_sva.a_mctl_xgfrz_wr:precondition1                                         unprocessed     ?          1 -     0.000 s      
+[1162] xgate_top.u_xgate_top_sva.a_mctl_xgfact_wr                                                      proven          ADcustom14  Infinite  0.000 s   
+[1163] xgate_top.u_xgate_top_sva.a_mctl_xgfact_wr:witness1                                             unprocessed     ?          1 -     0.000 s      
+[1164] xgate_top.u_xgate_top_sva.a_mctl_xgfact_wr:precondition1                                        unprocessed     ?          1 -     0.000 s      
+[1165] xgate_top.u_xgate_top_sva.a_mctl_brkie_wr                                                       proven          ADcustom14  Infinite  0.000 s   
+[1166] xgate_top.u_xgate_top_sva.a_mctl_brkie_wr:witness1                                              unprocessed     ?          1 -     0.000 s      
+[1167] xgate_top.u_xgate_top_sva.a_mctl_brkie_wr:precondition1                                         unprocessed     ?          1 -     0.000 s      
+[1168] xgate_top.u_xgate_top_sva.a_mctl_xgie_wr                                                        proven          ADcustom14  Infinite  0.000 s   
+[1169] xgate_top.u_xgate_top_sva.a_mctl_xgie_wr:witness1                                               unprocessed     ?          1 -     0.000 s      
+[1170] xgate_top.u_xgate_top_sva.a_mctl_xgie_wr:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[1171] xgate_top.u_xgate_top_sva.a_mctl_xge_hold                                                       proven          ADcustom14  Infinite  0.000 s   
+[1172] xgate_top.u_xgate_top_sva.a_mctl_xge_hold:witness1                                              unprocessed     ?          1 -     0.000 s      
+[1173] xgate_top.u_xgate_top_sva.a_mctl_xge_hold:precondition1                                         unprocessed     ?          1 -     0.000 s      
+[1174] xgate_top.u_xgate_top_sva.a_mctl_xgfrz_hold                                                     proven          ADcustom14  Infinite  0.000 s   
+[1175] xgate_top.u_xgate_top_sva.a_mctl_xgfrz_hold:witness1                                            unprocessed     ?          1 -     0.000 s      
+[1176] xgate_top.u_xgate_top_sva.a_mctl_xgfrz_hold:precondition1                                       unprocessed     ?          1 -     0.000 s      
+[1177] xgate_top.u_xgate_top_sva.a_mctl_xgfact_hold                                                    proven          ADcustom14  Infinite  0.000 s   
+[1178] xgate_top.u_xgate_top_sva.a_mctl_xgfact_hold:witness1                                           unprocessed     ?          1 -     0.000 s      
+[1179] xgate_top.u_xgate_top_sva.a_mctl_xgfact_hold:precondition1                                      unprocessed     ?          1 -     0.000 s      
+[1180] xgate_top.u_xgate_top_sva.a_mctl_brkie_hold                                                     proven          ADcustom14  Infinite  0.000 s   
+[1181] xgate_top.u_xgate_top_sva.a_mctl_brkie_hold:witness1                                            unprocessed     ?          1 -     0.000 s      
+[1182] xgate_top.u_xgate_top_sva.a_mctl_brkie_hold:precondition1                                       unprocessed     ?          1 -     0.000 s      
+[1183] xgate_top.u_xgate_top_sva.a_mctl_xgie_hold                                                      proven          ADcustom14  Infinite  0.000 s   
+[1184] xgate_top.u_xgate_top_sva.a_mctl_xgie_hold:witness1                                             unprocessed     ?          1 -     0.000 s      
+[1185] xgate_top.u_xgate_top_sva.a_mctl_xgie_hold:precondition1                                        unprocessed     ?          1 -     0.000 s      
+[1186] xgate_top.u_xgate_top_sva.a_xgss_set                                                            proven          ADcustom14  Infinite  0.000 s   
+[1187] xgate_top.u_xgate_top_sva.a_xgss_set:witness1                                                   unprocessed     ?          1 -     0.000 s      
+[1188] xgate_top.u_xgate_top_sva.a_xgss_set:precondition1                                              unprocessed     ?          1 -     0.000 s      
+[1189] xgate_top.u_xgate_top_sva.a_xgss_cause                                                          proven          ADcustom14  Infinite  0.000 s   
+[1190] xgate_top.u_xgate_top_sva.a_xgss_cause:witness1                                                 unprocessed     ?          1 -     0.000 s      
+[1191] xgate_top.u_xgate_top_sva.a_xgss_cause:precondition1                                            unprocessed     ?          1 -     0.000 s      
+[1192] xgate_top.u_xgate_top_sva.a_xgss_pulse                                                          proven          ADcustom14  Infinite  0.000 s   
+[1193] xgate_top.u_xgate_top_sva.a_xgss_pulse:witness1                                                 unprocessed     ?          1 -     0.000 s      
+[1194] xgate_top.u_xgate_top_sva.a_xgss_pulse:precondition1                                            unprocessed     ?          1 -     0.000 s      
+[1195] xgate_top.u_xgate_top_sva.a_sweifc_set                                                          proven          ADcustom14  Infinite  0.000 s   
+[1196] xgate_top.u_xgate_top_sva.a_sweifc_set:witness1                                                 unprocessed     ?          1 -     0.000 s      
+[1197] xgate_top.u_xgate_top_sva.a_sweifc_set:precondition1                                            unprocessed     ?          1 -     0.000 s      
+[1198] xgate_top.u_xgate_top_sva.a_sweifc_cause                                                        proven          ADcustom14  Infinite  0.000 s   
+[1199] xgate_top.u_xgate_top_sva.a_sweifc_cause:witness1                                               unprocessed     ?          1 -     0.000 s      
+[1200] xgate_top.u_xgate_top_sva.a_sweifc_cause:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[1201] xgate_top.u_xgate_top_sva.a_sweifc_pulse                                                        proven          ADcustom14  Infinite  0.000 s   
+[1202] xgate_top.u_xgate_top_sva.a_sweifc_pulse:witness1                                               unprocessed     ?          1 -     0.000 s      
+[1203] xgate_top.u_xgate_top_sva.a_sweifc_pulse:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[1204] xgate_top.u_xgate_top_sva.a_dbgclr_set                                                          proven          ADcustom14  Infinite  0.000 s   
+[1205] xgate_top.u_xgate_top_sva.a_dbgclr_set:witness1                                                 unprocessed     ?          1 -     0.000 s      
+[1206] xgate_top.u_xgate_top_sva.a_dbgclr_set:precondition1                                            unprocessed     ?          1 -     0.000 s      
+[1207] xgate_top.u_xgate_top_sva.a_dbgclr_cause                                                        proven          ADcustom14  Infinite  0.000 s   
+[1208] xgate_top.u_xgate_top_sva.a_dbgclr_cause:witness1                                               unprocessed     ?          1 -     0.000 s      
+[1209] xgate_top.u_xgate_top_sva.a_dbgclr_cause:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[1210] xgate_top.u_xgate_top_sva.a_dbgclr_pulse                                                        proven          ADcustom14  Infinite  0.000 s   
+[1211] xgate_top.u_xgate_top_sva.a_dbgclr_pulse:witness1                                               unprocessed     ?          1 -     0.000 s      
+[1212] xgate_top.u_xgate_top_sva.a_dbgclr_pulse:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[1213] xgate_top.u_xgate_top_sva.a_dbgset_set                                                          proven          ADcustom14  Infinite  0.000 s   
+[1214] xgate_top.u_xgate_top_sva.a_dbgset_set:witness1                                                 unprocessed     ?          1 -     0.000 s      
+[1215] xgate_top.u_xgate_top_sva.a_dbgset_set:precondition1                                            unprocessed     ?          1 -     0.000 s      
+[1216] xgate_top.u_xgate_top_sva.a_dbgset_rise                                                         proven          ADcustom14  Infinite  0.000 s   
+[1217] xgate_top.u_xgate_top_sva.a_dbgset_rise:witness1                                                unprocessed     ?          1 -     0.000 s      
+[1218] xgate_top.u_xgate_top_sva.a_dbgset_rise:precondition1                                           unprocessed     ?          1 -     0.000 s      
+[1219] xgate_top.u_xgate_top_sva.a_dbgset_hold                                                         proven          ADcustom14  Infinite  0.000 s   
+[1220] xgate_top.u_xgate_top_sva.a_dbgset_hold:witness1                                                unprocessed     ?          1 -     0.000 s      
+[1221] xgate_top.u_xgate_top_sva.a_dbgset_hold:precondition1                                           unprocessed     ?          1 -     0.000 s      
+[1222] xgate_top.u_xgate_top_sva.a_dbgset_ack                                                          proven          ADcustom14  Infinite  0.000 s   
+[1223] xgate_top.u_xgate_top_sva.a_dbgset_ack:witness1                                                 unprocessed     ?          1 -     0.000 s      
+[1224] xgate_top.u_xgate_top_sva.a_dbgset_ack:precondition1                                            unprocessed     ?          1 -     0.000 s      
+[1225] xgate_top.u_xgate_top_sva.a_dbgset_other                                                        proven          ADcustom14  Infinite  0.000 s   
+[1226] xgate_top.u_xgate_top_sva.a_dbgset_other:witness1                                               unprocessed     ?          1 -     0.000 s      
+[1227] xgate_top.u_xgate_top_sva.a_dbgset_other:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[1228] xgate_top.u_xgate_top_sva.a_dbg_excl                                                            proven          ADcustom14  Infinite  0.000 s   
+[1229] xgate_top.u_xgate_top_sva.a_dbg_excl:witness1                                                   unprocessed     ?          1 -     0.000 s      
+[1230] xgate_top.u_xgate_top_sva.a_vbr_wr_hi                                                           proven          ADcustom14  Infinite  0.000 s   
+[1231] xgate_top.u_xgate_top_sva.a_vbr_wr_hi:witness1                                                  unprocessed     ?          1 -     0.000 s      
+[1232] xgate_top.u_xgate_top_sva.a_vbr_wr_hi:precondition1                                             unprocessed     ?          1 -     0.000 s      
+[1233] xgate_top.u_xgate_top_sva.a_vbr_wr_lo                                                           proven          ADcustom14  Infinite  0.000 s   
+[1234] xgate_top.u_xgate_top_sva.a_vbr_wr_lo:witness1                                                  unprocessed     ?          1 -     0.000 s      
+[1235] xgate_top.u_xgate_top_sva.a_vbr_wr_lo:precondition1                                             unprocessed     ?          1 -     0.000 s      
+[1236] xgate_top.u_xgate_top_sva.a_vbr_hold_hi                                                         proven          ADcustom14  Infinite  0.000 s   
+[1237] xgate_top.u_xgate_top_sva.a_vbr_hold_hi:witness1                                                unprocessed     ?          1 -     0.000 s      
+[1238] xgate_top.u_xgate_top_sva.a_vbr_hold_hi:precondition1                                           unprocessed     ?          1 -     0.000 s      
+[1239] xgate_top.u_xgate_top_sva.a_vbr_hold_lo                                                         proven          ADcustom14  Infinite  0.000 s   
+[1240] xgate_top.u_xgate_top_sva.a_vbr_hold_lo:witness1                                                unprocessed     ?          1 -     0.000 s      
+[1241] xgate_top.u_xgate_top_sva.a_vbr_hold_lo:precondition1                                           unprocessed     ?          1 -     0.000 s      
+[1242] xgate_top.u_xgate_top_sva.a_vbr_locked                                                          proven          ADcustom14  Infinite  0.000 s   
+[1243] xgate_top.u_xgate_top_sva.a_vbr_locked:witness1                                                 unprocessed     ?          1 -     0.000 s      
+[1244] xgate_top.u_xgate_top_sva.a_vbr_locked:precondition1                                            unprocessed     ?          1 -     0.000 s      
+[1245] xgate_top.u_xgate_top_sva.a_swt_wr                                                              proven          ADcustom14  Infinite  0.000 s   
+[1246] xgate_top.u_xgate_top_sva.a_swt_wr:witness1                                                     unprocessed     ?          1 -     0.000 s      
+[1247] xgate_top.u_xgate_top_sva.a_swt_wr:precondition1                                                unprocessed     ?          1 -     0.000 s      
+[1248] xgate_top.u_xgate_top_sva.a_swt_hold                                                            proven          ADcustom14  Infinite  0.000 s   
+[1249] xgate_top.u_xgate_top_sva.a_swt_hold:witness1                                                   unprocessed     ?          1 -     0.000 s      
+[1250] xgate_top.u_xgate_top_sva.a_swt_hold:precondition1                                              unprocessed     ?          1 -     0.000 s      
+[1251] xgate_top.u_xgate_top_sva.a_xgif_bypass                                                         proven          ADcustom14  Infinite  0.000 s   
+[1252] xgate_top.u_xgate_top_sva.a_xgif_bypass:witness1                                                unprocessed     ?          1 -     0.000 s      
+[1253] xgate_top.u_xgate_top_sva.a_xgif_risc                                                           proven          ADcustom14  Infinite  0.000 s   
+[1254] xgate_top.u_xgate_top_sva.a_xgif_risc:witness1                                                  unprocessed     ?          1 -     0.000 s      
+[1255] xgate_top.u_xgate_top_sva.a_intreq_zero                                                         proven          ADcustom14  Infinite  0.000 s   
+[1256] xgate_top.u_xgate_top_sva.a_intreq_zero:witness1                                                unprocessed     ?          1 -     0.000 s      
+[1257] xgate_top.u_xgate_top_sva.a_intreq_valid                                                        proven          ADcustom14  Infinite  0.000 s   
+[1258] xgate_top.u_xgate_top_sva.a_intreq_valid:witness1                                               unprocessed     ?          1 -     0.000 s      
+[1259] xgate_top.u_xgate_top_sva.a_intreq_valid:precondition1                                          unprocessed     ?          1 -     0.000 s      
+[1260] xgate_top.u_xgate_top_sva.a_intreq_lowest                                                       proven          ADcustom14  Infinite  0.000 s   
+[1261] xgate_top.u_xgate_top_sva.a_intreq_lowest:witness1                                              unprocessed     ?          1 -     0.000 s      
+[1262] xgate_top.u_xgate_top_sva.a_swirq_gate                                                          proven          PRE    Infinite    0.000 s      
+[1263] xgate_top.u_xgate_top_sva.a_swirq_gate:witness1                                                 unprocessed     ?          1 -     0.000 s      
+[1264] xgate_top.u_xgate_top_sva.a_swirq_gate:precondition1                                            unprocessed     ?          1 -     0.000 s      

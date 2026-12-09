@@ -1,214 +1,230 @@
-# Task: write a SystemVerilog Assertion checker for the RTL in `rtl/`
+# Task: write a SystemVerilog Assertion checker for the RTL design in this workspace
 
-Your workspace directory is given in the message that invoked you. All
-paths below are relative to it. Work only inside it.
+You are a verification engineer. Write a set of SystemVerilog Assertions
+(SVA) that specify the behaviour of the design in this workspace, as a
+checker module bound to the design's top module.
 
-**Output (exactly these two files, nothing else):**
-- `sva/<top>_sva.sv`: a checker module plus a `bind` statement
-- `<top>_sva.f`: one line, `./sva/<top>_sva.sv`
+You are not looking for bugs. You are writing a specification that this RTL
+satisfies: every assertion you write must hold on the RTL exactly as it is.
 
-You are a verification engineer. Your checker is the executable
-specification of the design: a reviewer who has never seen the RTL should
-be able to read your properties and understand what the block does, how its
-interfaces behave, and how long everything takes. Every assertion must hold
-for all legal input sequences, every cover must describe a reachable
-scenario, and together the properties should specify all of the design's
-observable behaviour, exactly enough that any change to that behaviour
-would violate at least one assertion.
+## Workspace
 
-## The cardinal rule: specify intent, do not copy the code
+Your workspace is the directory named in your invocation message. Work only
+inside it. It contains:
 
-A property that restates an RTL statement checks the code against itself:
-it can never find a bug and it inherits every bug in the RTL. Forbidden
-patterns:
+- `rtl/` — the design's RTL source.
+- `doc/` — the design's documentation (datasheet, specification). If it is
+  a PDF, extract its text with `pdftotext -layout <file> -` and read all of
+  it.
+- `<top>.f` — the RTL file list; `<top>.tcl` — the tool setup script
+  (it names the clock and the reset, and their active level). `<top>` is the
+  base name of these two files. The top module is the one elaborated by the
+  setup script; its module name may differ from `<top>`.
+- `check_syntax.sh` — compiles the RTL together with your checker and prints
+  `SYNTAX OK` or `SYNTAX FAIL` with the errors. This is the only tool you may
+  run besides reading files and `pdftotext`.
 
-- copying the right-hand side of an `assign`
-  (`assign y = a & b;`  ->  `y == (a & b)`)
-- turning `if (c) r <= e;` into `c |=> r == $past(e)` with the same
-  condition and expression structure
-- walking the `if/else` priority chain of an `always` block and writing one
-  assertion per branch
-- re-implementing an RTL `always` block line by line inside the checker as a
-  "model"
+## Deliverables
 
-Instead, state what a designer or a datasheet would say, preferably in terms
-of the **ports** (bus transactions, outputs, interrupt, external lines) and
-of **time measured in clock cycles**. Self-test for every assertion: *could
-I have written this from a datasheet of the block, without seeing the code
-line it covers?* If not, rewrite it at a higher level. Referring to an
-internal signal is fine when it carries a meaningful concept (a state, a
-count, a mode bit), as long as the property says something the RTL text
-does not already say literally.
+Create exactly these two files in the workspace, and nothing else:
 
-## Step 0 — Read and set up
+1. `sva/<top>_sva.sv` — one checker module plus a `bind` statement that
+   instantiates it in the design's top module.
+2. `<top>_sva.f` — a single line: `./sva/<top>_sva.sv`
 
-- Read every file in `rtl/` completely, including the header comments: they
-  often describe the intended behaviour, timing and register map.
-- Read the `*.tcl` file in the workspace (do NOT run it). Find the clock
-  (`clock ...`), the reset expression and polarity (`reset ...`), the top
-  module (its name is `<top>` in the output file names) and any parameter
-  overrides or defines.
-- Evaluate every parameter, localparam and generate condition by hand for
-  the elaborated configuration and write the results in a comment block at
-  the top of the checker. Only the selected generate branches exist. A
-  macro that is not defined selects the `else` side of an `ifdef`.
+Run `./check_syntax.sh` after writing the checker and after every later
+edit, and fix every error until it prints `SYNTAX OK`. Then read every
+warning that points into your checker file. A warning that an operator,
+function or module was blackboxed, removed or left undriven means the tool
+replaced it with an arbitrary value, so everything computed from it is
+unconstrained: treat such a warning as an error and rewrite that logic.
+In auxiliary logic, avoid `*`, `/` and `%` unless both operands are
+constants.
 
-## Step 1 — Write the specification first (as a comment block)
+## Two sources, two levels
 
-Before writing any property, write a short datasheet of the block, in your
-own words, in a comment at the top of the checker:
+Your assertions come from two sources.
 
-1. **Purpose**: one paragraph on what the block does.
-2. **Interfaces**: each port group (bus, interrupt, external I/O) and its
-   protocol: when a read or write takes effect, read latency, which strobes
-   matter.
-3. **Register map**: for every software-visible address, each field, its
-   bit position, access type (read/write, read-only status, write-to-start,
-   clear-on-read, clear-on-write, ...), reset value, and the side effects of
-   reading or writing it. Note fields that always read as zero.
-4. **Operations and timing**: each operation the block performs (a
-   transfer, a timed pulse, a counted delay, ...), what starts it, how its
-   duration in clock cycles depends on configuration, what the outputs do
-   during it, and how it ends (status bits, interrupt).
-5. **Modes**: configuration bits that change behaviour, and how.
-6. **Free values**: registers with no reset, registers that are never
-   assigned in the elaborated design (or only in an `initial` block), and
-   inputs. These are arbitrary: they may hold any value and, if never
-   assigned, may change every cycle. Never assert their value; treat logic
-   that depends on them as depending on an arbitrary value.
+1. **Documentation → high-level properties.** The documentation is the
+   authority on what the design is supposed to do. Turn every concrete,
+   checkable statement in it into assertions: register map and read-back
+   values, reset values, what each control bit does, what each status bit
+   means and when it sets and clears, the order and duration of protocol
+   phases, what the outputs do in each mode, interrupt behaviour.
+2. **RTL → low-level, designer-intent properties.** Use the RTL for what the
+   designer evidently intended at the implementation level and the
+   documentation does not spell out: invariants between registers, how a
+   counter or state machine progresses, when a register must hold its value,
+   which events have priority when they happen in the same cycle,
+   relationships between internal state and the outputs.
 
-Then list the properties you plan, grouped by spec item. Every spec item
-should be covered by at least one assertion.
+If the documentation and the RTL disagree, follow the documentation.
+RTL-level properties, on the other hand, describe what the RTL actually
+does: never write an RTL-level property that you believe the RTL violates,
+even if you think the designer meant something else. If your analysis shows
+that an assertion would fail on this RTL, delete or correct it (and say so);
+never keep an assertion because you expect it to fail.
 
-## Step 2 — Property styles to use
+**Do not transcribe the RTL.** An assertion that copies an RTL statement
+only restates the code and says nothing new. For example, for
+`assign y = a & b;` do not write `y == (a & b)`, and for
+`if (c) r <= e;` do not write `c |=> r == $past(e)` with the same
+expression structure. A low-level property must say something the RTL text
+does not already say literally. Good forms are:
 
-Prefer these, roughly in this order:
+- **End-to-end behaviour**: a bus write followed by a read returns the
+  written field; a started operation finishes after the documented number
+  of time steps and raises its status flag; an input sampled during an
+  operation appears later at an output or in a readable register.
+- **Invariants** relating several signals: "when no operation is active the
+  counter does not move", "the line is never driven while X", "a status bit
+  can only be set while/after Y".
+- **Hold / stability**: a register keeps its value in every cycle in which
+  none of its documented update events happen (state the condition in terms
+  of the design's interface events, not by copying the RTL's `if` chain).
+- **Sequencing and timing**: what must happen next, or within / exactly
+  after N events, expressed as a temporal property.
+- **Event semantics**: the effect of an interface event (write, read, start,
+  end of operation) on all the state it is documented to affect, including
+  same-cycle collisions between events.
 
-- **Register-map semantics through the bus.** "After a write of value V to
-  address A, a read of A returns the written fields of V (and reserved bits
-  as zero) until the next write to A or an event documented to change the
-  field." Determine from the code whether read data is combinational or has
-  a fixed latency, and say so in the spec.
-- **Reset values seen at the ports.** In the first cycle after reset, a
-  read of each address returns the documented reset value, and outputs are
-  at their idle values. Use a checker-local flag that is 1 only in that
-  cycle (see template).
-- **Timing measured in cycles.** "Once an operation starts, output X is
-  asserted for exactly N cycles", "the done flag rises exactly N cycles
-  after start", "nothing changes until the prescaler has produced K
-  ticks". Use a small checker-local counter or `##N` / `[*N]` sequences
-  to measure time between port-visible events. Derive N from the
-  parameters and configuration registers, and compute it in the checker
-  with a `localparam` or function written from the spec formula, not by
-  copying an RTL expression.
-- **Side effects of software access.** Writing a control register starts an
-  operation, clears status, or aborts an operation in progress; reading a
-  status register clears it; and the field does not change without such a
-  cause ("stays stable unless X, Y or Z happens").
-- **Outputs in architectural terms.** For example: "the interrupt output is
-  high exactly when the enable bit and the pending bit, as seen through the
-  register map, are both set"; "the external line is driven only while an
-  operation is in progress".
-- **Invariants.** Mutual exclusion, one-hot, legal ranges of counts and
-  states, "busy implies the timer is non-zero", "idle implies the output is
-  released".
-- **Legal state sequences**, expressed through their observable effects.
-- **Bounded liveness.** "An operation started with configuration C ends
-  within N cycles", with a concrete, computed N.
+## Every assertion must be true
 
-Checker-local helper logic (flags, counters, shadow copies of fields
-written through the bus) is encouraged, as long as it models the
-**specification** ("the last value written to this field", "cycles since
-the operation started") and not the RTL's internal implementation.
+Write only assertions you believe hold for **every** legal input sequence.
+Think about the environment before writing each one:
 
-## Step 3 — Write the checker
+- **Inputs are unconstrained.** Unless the documentation states a usage rule,
+  any input can take any value in any cycle: reads and writes can happen in
+  the same cycle, back to back, to any address, with any data, and in the
+  middle of an ongoing operation (restarting or aborting it). External
+  input pins can toggle at any time. An assertion that assumes a "polite"
+  software sequence is false.
+- **Registers without a reset start with an arbitrary value**, and a register
+  that is never assigned is arbitrary forever. A register or variable that is
+  only set in an `initial` block counts as never assigned (`initial` blocks
+  are ignored). Never assert the value of such a register, or of any signal
+  computed from it (an output it selects, shifts or indexes, a stored copy),
+  and do not assume it has any value until the design has provably written
+  it.
+- **Reset.** Use the reset from the setup script with the polarity it gives.
+  Disable assertions during reset (`disable iff`). Remember that `$past`,
+  `$rose`, `$fell`, `$stable` and `|=>` look one cycle back or ahead; at the
+  first cycle after reset the past value is the reset value. Check reset
+  values in the first cycle after reset is released, e.g.
+  `$past(<reset active>) |-> <register> == <reset value>`. Never write an
+  assertion that is triggered by the reset being active (`<reset active> |->
+  ...` or `|=> ...`): assertions are only evaluated with reset released, so
+  such an assertion is never exercised.
+- **Parameters.** The design is elaborated with its default parameter values.
+  Read them and compute derived widths and constants yourself. You may write
+  parameter-generic assertions, but each one must be correct for the default
+  values. Use the design's own parameters and constants inside the checker
+  (pass them as checker parameters) rather than literal numbers when a value
+  comes from a parameter.
+- **Widths and arithmetic.** Match widths exactly; watch truncation,
+  wrap-around of counters, signedness, and comparisons of different widths.
+- **Same-cycle priority.** When two events can happen in the same cycle (for
+  example a software write and an internal end-of-operation), decide from the
+  RTL which one wins and make your assertion account for both.
+- **Conditions you rely on go in the antecedent.** The consequent (right of
+  `|->` / `|=>`) is a claim about the design, so it may only require things
+  the design controls. If a property holds only when the environment behaves
+  in a certain way (for example "no new write arrives while the operation
+  runs"), put that condition on the left side or in the auxiliary logic that
+  defines when the property applies, never inside the consequent: a legal
+  input that breaks it would then count as a violation.
+- **Bounded time, checked step by step.** Avoid open-ended forms (`[->N]`
+  reaching into an unbounded future, `s_eventually`, `##[1:$]`). For short
+  windows (up to a few tens of cycles) a fixed delay or repetition such as
+  `start ##1 (!write)[*N] |-> done` is fine. For longer durations do not
+  unroll time: such properties are fragile and impractical to check. Instead
+  keep a small auxiliary counter of the relevant events (clock cycles,
+  ticks, transfers), started by the start event and stopped when the
+  operation is interrupted, and assert relations between that counter and
+  the design's state that hold in every cycle, for example "while the
+  operation is active and fewer than N ticks have elapsed, busy is high" and
+  "when the N-th tick occurs, busy falls and the status flag rises".
+  Two rules make such counters work:
+  - When a duration is made of repeated shorter periods (a prescaler or
+    divider tick, a bit time, a beat), count those periods, not raw clock
+    cycles, and check the length of one period in its own property. A
+    counter of raw clocks over hundreds of cycles is no easier to check than
+    an unrolled window.
+  - Also assert, in every cycle, how your counter corresponds to the
+    design's own progress state (its own counter or phase), so that every
+    timing property only needs to look one cycle ahead.
+- **Timing.** `a |-> b` checks `b` in the same cycle as `a`; `a |=> b` checks
+  it in the next cycle; a register assigned with `<=` shows its new value one
+  cycle after the condition. Check each alignment against the RTL by hand.
 
-```systemverilog
-module <top>_sva #(/* parameters you need, same names and defaults as the DUT */) (
-  input clk, input rst,  // every port and internal signal you reference,
-                         // SAME name and width as in the DUT, all inputs
-);
-  default clocking cb @(posedge clk); endclocking
-  default disable iff (rst);   // the DUT's reset expression and polarity
+Before finalising, walk through each assertion and try to construct an input
+sequence that violates it. If you find one, fix or delete the assertion and
+say so.
 
-  // 1 only in the first cycle after reset is released
-  logic first_cyc;
-  always @(posedge clk or posedge rst)   // match the DUT's reset style
-    if (rst) first_cyc <= 1'b1; else first_cyc <= 1'b0;
-  ...
-endmodule
+## Every assertion must be meaningful
 
-bind <top> <top>_sva #(.P1(P1) /* each parameter you declared */) u_sva (.*);
-```
+- Its antecedent (the left side of `|->` / `|=>`) must be reachable from reset
+  with legal inputs. An assertion whose trigger can never happen proves
+  nothing. Avoid antecedents that combine conditions which cannot occur
+  together.
+- Do not write tautologies or assertions that only check that a signal equals
+  itself or a constant that the code ties off.
 
-`.*` connects by name, so every checker input must exactly match a DUT
-signal name. If the design has submodules, write one checker per module
-type and bind it to that module type; do not use hierarchical references.
-With several clocks, give each property its explicit clock and never mix
-`$past` across clock domains.
+## Specify the whole design
 
-### Correctness rules (a false assertion is worse than a missing one)
+Together, the assertions should specify all of the design's observable
+behaviour, so that every behaviour the design exhibits is pinned down by at
+least one of them. Systematically go through:
 
-- **Environment.** Reset is applied once at the start and then stays
-  inactive. Inputs are otherwise unconstrained: any input may take any
-  value in any cycle, including bus reads and writes in the same cycle as
-  other events, writes in the middle of an operation, and writes to any
-  address. Antecedents must account for every such interference
-  (typically "... and no bus write in between").
-- Do not write properties that need reset to be asserted again.
-- **`|=>` alignment.** In `A |=> B`, `B` is evaluated one cycle after `A`;
-  any signal in `B` that should refer to the cycle of `A` must be wrapped
-  in `$past(...)`. In `A ##1 B |-> C`, all of `C` is evaluated in the cycle
-  of `B`.
-- **Widths and wrap-around.** Arithmetic in the RTL wraps at the register
-  width; casts like `W'(x - 1)` make that explicit. Values written through
-  a bus are truncated to the field width.
-- **Out-of-range indexing.** A variable bit-select or shift by an index
-  that may exceed the declared range yields X or 0; if such an index is
-  free or unreset, do not assert the result.
-- Free values (Step 1, item 6): never assert their value or stability.
-- Avoid `===`, `!==`, `$isunknown`. No unbounded liveness (`s_eventually`,
-  `##[1:$]`, `[*]` without an upper bound).
-- Every assert and cover has a unique, descriptive label
-  (`a_<spec_item>_...`, `c_<scenario>_...`).
+- every output port, in every mode and phase;
+- every register and state variable: its reset value, every event that
+  changes it, the value it takes, and the fact that it holds otherwise;
+- every readable register field (what a read returns, for every address);
+- every counter: start value, step, end condition, what happens at the end;
+- every control bit and option, and every combination the documentation
+  describes;
+- every status/interrupt flag: set condition, clear condition(s), priority;
+- every data path from an input to an output or a stored value.
 
-### Covers
+Make a list of these items first (in a message), then write assertions for
+each, then check the list again for anything you skipped. Many small,
+precise assertions are better than a few large ones.
 
-Write 10–20 `cover property` statements, one per interesting scenario of
-the spec: each operation started and completed in each mode, each status or
-interrupt event, each register written and read back, the end of each timed
-phase. Covers may be long when the scenario genuinely takes many cycles.
-Do not write covers that need reset again, a feature disabled by the
-parameters, or a value outside a register's reachable range.
+## Coding rules
 
-## Step 4 — Syntax check (the only command you may run)
+- One checker module, e.g. `module <top>_sva (...)`, with an input port for
+  every top-module port you use and for every internal signal you need.
+  Name the checker ports exactly like the design's signals and bind with
+  `bind <top_module> <top>_sva #(...) u_<top>_sva (.*);` so that internal
+  signals connect by name. Declare port widths to match the design.
+- Use `default clocking @(posedge <clk>); endclocking` and
+  `default disable iff (<reset active>);`.
+- Give every assertion a label: `a_<short_name>: assert property (...);`.
+- Write only `assert property`. Do **not** write any `cover property`
+  statements and do not write `assume property` unless the documentation
+  states an explicit rule the environment must follow; if you write one,
+  quote that rule in its comment.
+- Use only synthesizable-style SystemVerilog in the checker: no `initial`
+  blocks, no `$display`, no delays (`#`), no classes. Auxiliary logic
+  (e.g. a small modelling register to remember a written value) is allowed in
+  the checker if it is clocked by the same clock and reset by the same reset.
+- Do not modify anything in `rtl/` or any other existing file.
 
-The only command you may run is `./check_syntax.sh` in the workspace
-directory. It compiles and elaborates the RTL together with your checker
-and prints ERROR/WARNING lines followed by `SYNTAX OK` or `SYNTAX FAIL`.
-Do not run any other tool, the tcl script, or any simulator, and do not
-read anything outside the workspace.
+## Document your reasoning
 
-Fix every ERROR and every warning that comes from your checker or the bind.
-Warnings inside `rtl/` are not yours to fix, but read them: they often
-reveal undriven or truncated signals, which are free values.
+- Above every assertion write a short comment that names its source (the
+  documentation section/table, or the RTL construct such as "counter reload
+  logic") and explains in one sentence why it holds.
+- As you work, explain your reasoning in plain text messages: which
+  behaviours you identified, what you plan to assert, and especially every
+  time you weaken, rewrite or delete an assertion, say which one and why.
 
-## Step 5 — Self-review
+## Procedure
 
-Go through every assertion and check:
-
-1. **Truth.** Is it true for every input sequence, including a bus access
-   in any cycle and a write that interrupts an operation? Are `$past`
-   alignment, widths and the elaborated parameter values right? If you are
-   not sure, narrow the antecedent (e.g. exclude interfering writes) or
-   delete the assertion.
-2. **Non-vacuity.** Can its antecedent actually happen after reset?
-3. **Intent.** Does it pass the datasheet test from the cardinal rule? If it
-   is a copy of an RTL statement, rewrite it.
-4. **Completeness.** Does every register field, every output, every timed
-   phase and every mode appear in at least one assertion that pins its
-   exact value or duration? Is every documented side effect checked, and
-   also the absence of change when nothing happens?
-
-Do not modify anything in `rtl/`, the tcl script, or the RTL filelist.
-Finish with a short summary listing the number of asserts and covers.
+1. Read the setup script, the file list, all RTL, and all documentation.
+2. Write the list of behaviours to specify (see "Specify the whole design").
+3. Write the checker and the `.f` file.
+4. Run `./check_syntax.sh`; fix errors until `SYNTAX OK`.
+5. Review every assertion against "Every assertion must be true" and
+   "Every assertion must be meaningful"; fix, then re-run the syntax check.
+6. Finish with a short summary of what the checker specifies.
