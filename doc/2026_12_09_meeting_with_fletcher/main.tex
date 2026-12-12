@@ -4,7 +4,8 @@
 
 \usepackage{graphicx}
 \usepackage{tabularx}
-\usepackage{xcolor}
+\usepackage[dvipsnames]{xcolor}
+\setbeameroption{hide notes}
 
 \graphicspath{ {./} }
 
@@ -20,6 +21,12 @@
 \centering
 \includegraphics[width=0.9\textwidth]{oracle}
 \end{figure}
+\note{
+Our initial exploration started with essentially a pure RTL2SVA conversion.
+We experimented an \textit{Oracle}-style approach.
+Our results were pretty poor even on small designs. There were a lot of
+syntax errors and the assertions we're not of the greatest quality.
+}
 \end{frame}
 
 \begin{frame}{Why?}
@@ -28,6 +35,10 @@
 \includegraphics[width=0.45\textwidth, height=0.45\textwidth]{python_count}
 \includegraphics[width=0.45\textwidth, height=0.45\textwidth]{verilog_count}
 \end{figure}
+\note{It may be so that this - meaning zero-shot generation - will not get
+better significantly. Verilog data is scare to come by and even with
+proprietary source, it is unlikely to ever come close to other languages.
+}
 \end{frame}
 
 \begin{frame}{HLE style Verilog Knowledge Benchmark}
@@ -46,6 +57,11 @@ sensitivity-list trigger and infers the correct sequential logic
 are silently removed
 \end{enumerate}
 \end{example}
+\note{
+I wanted to test how well the LLMs knew about Verilog in general not just
+generating them. I converted \textit{Verilog: Frequently Asked Questions — Language, Applications and Extensions (Chonnad \& Balachander, Springer 2004)}
+into an HLE-style MCQ benchmark.
+}
 \end{frame}
 
 \begin{frame}{Power of Autonomy}
@@ -67,6 +83,15 @@ window, even \texttt{opus} failed to output atleast the correct number of answer
 \item The agents made 3-5 \texttt{Read} calls
 \item They also used \texttt{head -c} to peek at the file before answering
 \end{itemize}
+\note{When I was running this I noticed some peculiar patterns. When the benchmark
+was run using an agent, the model chunked how many questions it took in. It
+also reread its answers.
+
+I noticed a similar pattern when generating assertions too. The agent sometimes
+checks its output, it goes back to edit it, it looks at the RTL file again -
+quite like how a human might do so.
+
+All of this was impossible in our old oracle model}
 \end{frame}
 
 \begin{frame}{Automated Prompt Optimization}
@@ -74,6 +99,11 @@ window, even \texttt{opus} failed to output atleast the correct number of answer
 \centering
 \includegraphics[width=\textwidth]{flow}
 \end{figure}
+\note{
+I restricted myself to improving the performance to only the prompt. Instead
+of manually finetuning it, I constructed this loop to do so.
+
+}
 \end{frame}
 
 \begin{frame}{Key techniques identified}
@@ -96,13 +126,13 @@ As you work, explain your reasoning in plain text}}
 \resizebox{\columnwidth}{!}{%
 \begin{tabular}{|c|c|c|c|}
 \hline
-Metric & AssertLLM2 \texttt{sonnet-4.5} & AssertLLM2 \texttt{opus-5.5} & Ours \texttt{opus-5.5}\\
+Metric                 &AssertLLM2 \texttt{sonnet-4.5}    &AssertLLM2 \texttt{opus-5.5}    &Ours \texttt{opus-5.5}\\
 \hline
-Proven & ?/?($\approx$ 79\%)  & 125/126 (99.2\%) & 427/428 (99.7\%)\\
-Formal Coverage & $\approx 10\%$ & 12.75\% & 93.57\% \\
-Stimuli Coverage & - & 21.19\% & 95.74\% \\
-COI Coverage & $\approx 59\%$ & 64.86\% & 97.74\% \\
-Proof-core Coverage & $\approx 10\%$ & 12.75\% & 93.57\% \\
+Proven                 &?/?($\approx$ 79\%)               &125/126 (99.2\%)                &{\color{Green}427/428 (99.7\%)}\\
+Formal Coverage        &$\approx 10\%$                    &12.75\%                         &{\color{Green}93.57\% }\\
+Stimuli Coverage       &-                                 &21.19\%                         &{\color{Green}95.74\% }\\
+COI Coverage           &$\approx 59\%$                    &64.86\%                         &{\color{Green}97.74\% }\\
+Proof-core Coverage    &$\approx 10\%$                    &12.75\%                         &{\color{Green}93.57\% }\\
 \hline
 \end{tabular}%
 }
